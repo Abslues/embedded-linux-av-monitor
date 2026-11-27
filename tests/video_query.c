@@ -2,55 +2,104 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <fcntl.h>
+#include <errno.h>
 #include <sys/ioctl.h>
 #include <linux/videodev2.h>
+#include "video_query.h"
 
 int main(int argc, char *argv[])
 {
     int fd;
-    
+    int ret = 0;
     struct v4l2_capability cap = {0};
     unsigned int caps;
-
-    // 1. 检查命令行参数
+    struct v4l2_fmtdesc fmt = {0};
+    fmt.index = 0;
+    fmt.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+    char pixel[8] = {0};
+    
+    // 检查命令行参数
     if(argc != 2)
     {
         fprintf(stderr, "Usage: %s <video_device>\n", argv[0]);
         return EXIT_FAILURE;
     }
-    // 2. 打开视频设备
+    // 打开视频设备
     fd = open(argv[1],O_RDWR);
     if(fd < 0)
     {
         perror("failed to open device");
         return -1;
     }
-    // 3. 调用ioctl查询设备能力
+    // 调用ioctl查询设备能力
     if(ioctl(fd,VIDIOC_QUERYCAP,&cap) < 0)
     {
         perror("failed to ioctl");
         close(fd);
         return -1;
     }
-    // 4. 打印设备基本信息
-    printf("driver:%s,device:%s,bus info:%s\n",cap.driver,cap.card,cap.bus_info);
-    // 5. 确定使用capabilities还是device_caps
+    // 打印设备基本信息
+    printf("driver:%s\ndevice:%s\nbus info:%s\n",cap.driver,cap.card,cap.bus_info);
+    // 确定使用capabilities还是device_caps
     if (cap.capabilities & V4L2_CAP_DEVICE_CAPS) 
-    caps = cap.device_caps;
+    {
+        caps = cap.device_caps;
+    }
     else
-    caps = cap.capabilities;
+    {
+        caps = cap.capabilities;
+    }
 
-    // 6. 判断设备支持的功能
+    // 判断设备支持的功能
     if (caps & V4L2_CAP_VIDEO_CAPTURE)
-    printf("support video capture\n");
-
+    {
+        printf("support video capture\n");
+        ret = 1;
+    }
     if (caps & V4L2_CAP_VIDEO_OUTPUT)
-    printf("support video output\n");
+    {
+        printf("support video output\n");
+    }
 
     if (caps & V4L2_CAP_STREAMING)
-    printf("support streaming\n");
+    {
+        printf("support streaming\n");
+    }
 
-    // 7. 关闭设备
+    //如果设备支持采集，就打印格式编号、FourCC、description，以及是否为压缩格式，没有就跳过
+    if(ret)
+    {
+        printf("support video formats:\n");
+        while(!errno)
+        {
+            ioctl(fd,VIDIOC_ENUM_FMT,&fmt);
+            getfourcc(fmt.pixelformat, pixel);
+            printf("[%d]%s\n",fmt.index,pixel);
+            printf("    Description:%s",fmt.description);
+            if(fmt.flags&V4L2_FMT_FLAG_COMPRESSED)
+            {
+                printf("    Compressed:yes");
+            }
+            else
+            {
+                printf("    Compressed:no"); 
+            }
+            fmt.index++;
+        }
+        if(errno != EINVAL)
+        {
+            perror("something wrong when enum formats\n");
+            close(fd);
+            return -1;
+        }
+
+    }
+    else
+    {
+        printf("not support video formats.\n");
+    }
+
+    // 关闭设备
     close(fd);
     return 0;
 }

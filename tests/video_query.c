@@ -1,3 +1,4 @@
+#include <asm-generic/errno-base.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -10,6 +11,8 @@
 int main(int argc, char *argv[])
 {
     int fd;
+    int ret = EXIT_FAILURE;
+    int enumcount = 0;
 
     struct v4l2_capability cap = {0};
     unsigned int caps;
@@ -30,15 +33,17 @@ int main(int argc, char *argv[])
     fd = open(argv[1],O_RDWR);
     if(fd < 0)
     {
-        perror("failed to open device");
+        perror("failed to open device\n");
         return -1;
     }
     // 调用ioctl查询设备能力
     if(ioctl(fd,VIDIOC_QUERYCAP,&cap) < 0)
     {
+        if(errno != EINVAL)
+        {
         perror("failed to ioctl");
-        close(fd);
-        return -1;
+        goto ioctl_error;
+        }
     }
     // 打印设备基本信息
     printf("driver:%s\ndevice:%s\nbus info:%s\n",cap.driver,cap.card,cap.bus_info);
@@ -74,7 +79,7 @@ int main(int argc, char *argv[])
         printf("support video formats:\n");
         while(ioctl(fd,VIDIOC_ENUM_FMT,&fmt) == 0)
         {
-            
+            enumcount++;    
             getfourcc(fmt.pixelformat, pixel);
             printf("[%u]%s\n",fmt.index,pixel);
             printf("    Description:%s\n",fmt.description);
@@ -88,15 +93,19 @@ int main(int argc, char *argv[])
             }
             if(enum_framesizes(fd,fmt.pixelformat) < 0)
             {
-                return -1;        
+                perror("something wrong when enum frame size or interval\n");
+                goto ioctl_error;        
             }
             fmt.index++;
         }
         if(errno != EINVAL)
         {
             perror("something wrong when enum formats\n");
-            close(fd);
-            return -1;
+            goto ioctl_error;
+        }
+        if((errno == EINVAL) && (!enumcount))
+        {
+            printf("no enum result\n");
         }
 
     }
@@ -106,6 +115,9 @@ int main(int argc, char *argv[])
     }
 
     // 关闭设备
+    ret = EXIT_SUCCESS;
+
+ioctl_error:
     close(fd);
-    return 0;
+    return ret;
 }

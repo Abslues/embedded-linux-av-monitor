@@ -10,13 +10,12 @@
 int main(int argc, char *argv[])
 {
     int fd;
-    int ret = 0;
     struct v4l2_capability cap = {0};
     unsigned int caps;
     struct v4l2_fmtdesc fmt = {0};
     fmt.index = 0;
     fmt.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
-    char pixel[8] = {0};
+    char pixel[5] = {0};
     
     // 检查命令行参数
     if(argc != 2)
@@ -54,7 +53,7 @@ int main(int argc, char *argv[])
     if (caps & V4L2_CAP_VIDEO_CAPTURE)
     {
         printf("support video capture\n");
-        ret = 1;
+        
     }
     if (caps & V4L2_CAP_VIDEO_OUTPUT)
     {
@@ -67,22 +66,22 @@ int main(int argc, char *argv[])
     }
 
     //如果设备支持采集，就打印格式编号、FourCC、description，以及是否为压缩格式，没有就跳过
-    if(ret)
+    if(caps & V4L2_CAP_VIDEO_CAPTURE)
     {
         printf("support video formats:\n");
-        while(!errno)
+        while(ioctl(fd,VIDIOC_ENUM_FMT,&fmt) == 0)
         {
-            ioctl(fd,VIDIOC_ENUM_FMT,&fmt);
+            
             getfourcc(fmt.pixelformat, pixel);
-            printf("[%d]%s\n",fmt.index,pixel);
-            printf("    Description:%s",fmt.description);
+            printf("[%u]%s\n",fmt.index,pixel);
+            printf("    Description:%s\n",fmt.description);
             if(fmt.flags&V4L2_FMT_FLAG_COMPRESSED)
             {
-                printf("    Compressed:yes");
+                printf("    Compressed:yes\n");
             }
             else
             {
-                printf("    Compressed:no"); 
+                printf("    Compressed:no\n"); 
             }
             fmt.index++;
         }

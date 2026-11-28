@@ -10,11 +10,14 @@
 int main(int argc, char *argv[])
 {
     int fd;
+
     struct v4l2_capability cap = {0};
     unsigned int caps;
+
     struct v4l2_fmtdesc fmt = {0};
     fmt.index = 0;
-    fmt.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+    fmt.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;       
+
     char pixel[5] = {0};
     
     // 检查命令行参数
@@ -82,6 +85,10 @@ int main(int argc, char *argv[])
             else
             {
                 printf("    Compressed:no\n"); 
+            }
+            if(enum_framesizes(fd,fmt.pixelformat) < 0)
+            {
+                return -1;        
             }
             fmt.index++;
         }

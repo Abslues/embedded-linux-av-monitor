@@ -37,7 +37,7 @@ int enum_framesizes(int fd,unsigned int pixelformat)
         struct v4l2_frmsizeenum frmsize = {0};
         frmsize.index = 0;
         frmsize.pixel_format = pixelformat;
-        while(ioctl(fd, VIDIOC_ENUM_FRAMESIZES, &frmsize) == 0)
+        while(xioctl(fd, VIDIOC_ENUM_FRAMESIZES, &frmsize) == 0)
         {   
             enumcount++;
             printf("\n");
@@ -89,7 +89,7 @@ int enum_frameintervals(int fd,unsigned int pixelformat,unsigned int width,unsig
         frmival.width = width;
         frmival.height = height;
         double fps;
-        while(ioctl(fd,VIDIOC_ENUM_FRAMEINTERVALS,&frmival) == 0)
+        while(xioctl(fd,VIDIOC_ENUM_FRAMEINTERVALS,&frmival) == 0)
         {
             enumcount++;
             switch(frmival.type){
@@ -122,7 +122,7 @@ int enum_frameintervals(int fd,unsigned int pixelformat,unsigned int width,unsig
         return 0;
     }
 
-int xioctl(int fd, int cmd, void *arg)
+int xioctl(int fd, unsigned long cmd, void *arg)
 {
     int ret;
 

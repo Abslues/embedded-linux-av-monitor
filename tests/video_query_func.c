@@ -62,7 +62,7 @@ int enum_framesizes(int fd,unsigned int pixelformat)
         }
         if(errno != EINVAL)
         {
-            perror("something wrong when enum framesize\n");
+            perror("something wrong when enum framesize");
             return -1;
         }
         if((errno == EINVAL) && (!enumcount))
@@ -101,7 +101,7 @@ int enum_frameintervals(int fd,unsigned int pixelformat,unsigned int width,unsig
                 }
                 else
                 {
-                    printf("illegal frame interval data");
+                    printf("illegal frame interval data\n");
                 }
                 break;
                 case V4L2_FRMIVAL_TYPE_STEPWISE:
@@ -112,7 +112,7 @@ int enum_frameintervals(int fd,unsigned int pixelformat,unsigned int width,unsig
         }
         if(errno != EINVAL)
         {
-            perror("something wrong when enum frameintervals\n");
+            perror("something wrong when enum frameintervals");
             return -1;
         }
         if((errno == EINVAL) && (!enumcount))
@@ -121,3 +121,14 @@ int enum_frameintervals(int fd,unsigned int pixelformat,unsigned int width,unsig
         }
         return 0;
     }
+
+int xioctl(int fd, int cmd, void *arg)
+{
+    int ret;
+
+    do {
+        ret = ioctl(fd, cmd, arg);
+    } while (ret == -1 && errno == EINTR);
+
+    return ret;
+}

@@ -16,3 +16,16 @@ target_compile_options(video_query PRIVATE
     -Wextra
     -O2
 )
+
+add_executable(video_capture
+    tests/video_capture.c
+    tests/video_query_func.c
+)
+
+target_include_directories(video_capture PRIVATE
+    include
+)
+
+target_compile_options(video_capture PRIVATE
+    -Wall -Wextra -O2
+)

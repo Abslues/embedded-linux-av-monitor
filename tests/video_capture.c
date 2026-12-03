@@ -34,6 +34,8 @@ int main(int argc, char *argv[])
     buf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
     buf.memory = V4L2_MEMORY_MMAP;
 
+    int map_count = -1;
+
     struct video_buffer {
     void *start;
     size_t length;
@@ -135,7 +137,7 @@ int main(int argc, char *argv[])
     }
 
      //调用VIDIOC_REQBUFS申请四个缓冲区
-    if(xioctl(fd,VIDIOC_REQBUFS,&req) < 0)
+    if(xioctl(fd,VIDIOC_REQBUFS,&req) < 0 || req.count ==0)
     {
         perror("failed to request buffer");
         goto out_close; 
@@ -145,6 +147,11 @@ int main(int argc, char *argv[])
 
     //用calloc申请一块区域保存管理缓冲区信息的数组
     video_buffers = calloc(req.count, sizeof(*video_buffers));
+    if (video_buffers == NULL)
+    {
+        perror("failed to calloc");
+        goto out_freealloc;
+    }
 
     //调用VIDIOC_QUERYBUF查询申请到的缓冲区的信息，并用mmap进行映射
     for(buf.index = 0;buf.index <= req.count-1;buf.index++)
@@ -152,14 +159,15 @@ int main(int argc, char *argv[])
         if(xioctl(fd,VIDIOC_QUERYBUF,&buf) < 0)
         {
             perror("failed to query buffer");
-            goto out_release; 
+            goto out_unmap; 
         }
         void *start = mmap(NULL,buf.length,PROT_READ | PROT_WRITE,MAP_SHARED,fd,buf.m.offset);
         if (start == MAP_FAILED)
         {
             perror("failed to mmap");
-            goto out_release;
+            goto out_unmap;
         }
+        map_count++;
         video_buffers[buf.index].start = start;
         video_buffers[buf.index].length = buf.length;
         printf("\n\nBuffer[%u]:\n    Length:%u\n    Offset:%u\n    Address%p\n",buf.index,buf.length,buf.m.offset,video_buffers[buf.index].start);        
@@ -169,13 +177,15 @@ int main(int argc, char *argv[])
 
     //最后统一释放资源并退出
     ret = EXIT_SUCCESS;
-out_release:
-    buf.index = buf.index == req.count-1 ? buf.index : buf.index-1;
-    while(buf.index >= 0)
+out_unmap:
+    while(map_count >= 0)
     {
-        munmap(video_buffers[buf.index].start,video_buffers[buf.index].length);    
-        buf.index--;
+        munmap(video_buffers[map_count].start,video_buffers[map_count].length);    
+        map_count--;
     }
+out_freealloc:
+    free(video_buffers);
+out_freebuf:
     req.count = 0;
     ioctl(fd, VIDIOC_REQBUFS, &req);    
 out_close:

@@ -1,3 +1,4 @@
+#include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
@@ -11,6 +12,7 @@
 int main(int argc, char *argv[])
 {
     int fd;
+    FILE *fp;
     int ret = EXIT_FAILURE;
     char pixel[5] = {0};
 
@@ -36,11 +38,26 @@ int main(int argc, char *argv[])
 
     int map_count = -1;
 
+    struct v4l2_buffer qbuf = {0};
+    qbuf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+    qbuf.memory = V4L2_MEMORY_MMAP;
+
+    struct v4l2_buffer dqbuf = {0};
+    dqbuf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+    dqbuf.memory = V4L2_MEMORY_MMAP;
+
+    enum v4l2_buf_type type;
+    type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+
+
     struct video_buffer {
     void *start;
     size_t length;
     };
     struct video_buffer *video_buffers;
+
+    ssize_t written = 0;
+    ssize_t n = 0;
 
     // 检查命令行参数
     if(argc != 2)
@@ -154,7 +171,7 @@ int main(int argc, char *argv[])
     }
 
     //调用VIDIOC_QUERYBUF查询申请到的缓冲区的信息，并用mmap进行映射
-    for(buf.index = 0;buf.index <= req.count-1;buf.index++)
+    for(buf.index = 0;buf.index < req.count;buf.index++)
     {
         if(xioctl(fd,VIDIOC_QUERYBUF,&buf) < 0)
         {
@@ -174,9 +191,75 @@ int main(int argc, char *argv[])
     }
     printf("All buffers mapped successfully.\n");
 
+    /*
+        接下来尝试获得一帧图像：先用VIDIOC_QBUF将缓冲区交给驱动，
+        然后使用VIDIOC_STREAMON开始采集，然后VIDIOC_DQBUF取出一帧图像，目前只取一帧，
+        检查取出的帧的标志位是否有错误，接着把它写入/root目录下的frame.jpg中，
+        最后VIDIOC_STREAMOFF关闭图像采集
+    */
+    
+    for(qbuf.index = 0;qbuf.index < req.count;qbuf.index++)
+    {
+        if(xioctl(fd,VIDIOC_QBUF,&qbuf) < 0)
+        {
+            perror("failed to queue buffer");
+            goto out_unmap;               
+        }
+        printf("queue buffer%u\n",qbuf.index);
+    }
+
+    if(xioctl(fd,VIDIOC_STREAMON,&type) < 0)
+    {
+        perror("failed to streamon");
+        goto out_unmap;               
+    }
+    printf("start stream...\n");
+
+    sleep(5);
+    printf("wait for 5 seconds...\n");
+
+    if(xioctl(fd,VIDIOC_DQBUF,&dqbuf) < 0)
+    {
+        perror("failed to dequeue buffer");
+        goto out_unmap;               
+    }
+    printf("dequeue buffer\n");
+
+    if(dqbuf.flags & V4L2_BUF_FLAG_ERROR)
+    {
+        perror("dequeue buffer was wrong");
+        goto out_unmap; 
+    }
+    printf("Dequeue buffer's:\nIndex:%u\nBytesused:%u\nSequence:%u\nTimestamp:%ld\n",dqbuf.index,dqbuf.bytesused,dqbuf.sequence,dqbuf.timestamp.tv_sec);
+
+    fp = fopen("/root/frame.jpg","wb");
+    if (!fp)
+	{
+        perror("failed to fopen");
+        goto out_fclose;
+    }
+
+    while((size_t)written < dqbuf.bytesused)
+    {
+        n = fwrite(video_buffers[dqbuf.index].start,1,dqbuf.bytesused-written,fp);
+        if(n == 0)
+        {
+            perror("failed to fwrite");
+            goto out_fclose;
+        }
+        written += n;
+    }
+
+    if(xioctl(fd, VIDIOC_STREAMOFF, &type) < 0)
+    {
+        perror("failed to streamoff");
+        goto out_close; 
+    }
 
     //最后统一释放资源并退出
     ret = EXIT_SUCCESS;
+out_fclose:
+    fclose(fp);
 out_unmap:
     while(map_count >= 0)
     {

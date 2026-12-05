@@ -2,11 +2,13 @@
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdint.h>
 #include <sys/poll.h>
 #include <unistd.h>
 #include <fcntl.h>
 #include <errno.h>
 #include <time.h>
+#include <limits.h>
 #include <sys/ioctl.h>
 #include <sys/mman.h>
 #include <linux/videodev2.h>
@@ -30,7 +32,7 @@ int main(int argc, char *argv[])
     double fps;
 
     struct v4l2_requestbuffers req = {0};
-    req.count = 4;
+    req.count = 8;
     req.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
     req.memory = V4L2_MEMORY_MMAP;
 
@@ -49,15 +51,22 @@ int main(int argc, char *argv[])
     dqbuf.memory = V4L2_MEMORY_MMAP;
 
     int Frame_count = -1;
-    unsigned long int bytesused_total = 0;
+    uint64_t bytesused_total = 0;
     unsigned int bytesused_biggest = 0;
-    unsigned int bytesused_smallest = 921600;
+    unsigned int bytesused_smallest = UINT_MAX;
     double average_bytesused = 0;
     double biterate = 0;
     double total_time = 0;
+    uint32_t last_sequence = -1;
+    uint32_t drop_frame = 0;
+
+    useconds_t delay_us;
 
     struct timespec start;
     struct timespec end;
+    struct timespec cost_time1;
+    struct timespec cost_time2;
+    double cost_time_total = 0;
 
 
     enum v4l2_buf_type type;
@@ -78,11 +87,16 @@ int main(int argc, char *argv[])
     ssize_t n = 0;
 #endif
     // 检查命令行参数
-    if(argc != 2)
+    if((argc != 2) & (argc != 3))
     {
-        fprintf(stderr, "Usage: %s <video_device>\n", argv[0]);
+        fprintf(stderr, "Usage: %s <video_device> [delay_ms]\n", argv[0]);
         goto exit;
     }
+
+    delay_us = argc == 3 ? (useconds_t)atoi(argv[2])*1000 : 0;
+    
+
+    printf("=================================================\n");
 
     // 打开视频设备
     fd = open(argv[1],O_RDWR | O_NONBLOCK);
@@ -177,7 +191,7 @@ int main(int argc, char *argv[])
         perror("request buffer");
         goto out_close; 
     }
-    printf("Requested buffers: 4\n");
+    printf("Requested buffers: 8\n");
     printf("Allocated buffers: %u\n",req.count);
 
     //用calloc申请一块区域保存管理缓冲区信息的数组
@@ -236,7 +250,7 @@ int main(int argc, char *argv[])
     }
     printf("start stream...\n");
 
-    while(Frame_count <= 300)
+    while(Frame_count < 300)
     {
         poll_ret = poll(&pfd,1,5000);
         if (poll_ret < 0)
@@ -269,38 +283,51 @@ int main(int argc, char *argv[])
                 fprintf(stderr,"dequeue buffer was wrong");
                 goto out_streamoff; 
             }
+            clock_gettime(CLOCK_MONOTONIC, &cost_time1);
             Frame_count++;
-            if(Frame_count == 0)
-            {
+            switch(Frame_count){
+                case 0:
                 clock_gettime(CLOCK_MONOTONIC, &start);
-            }
-            if(Frame_count == 300)
-            {
+                break;
+                case 300:
                 clock_gettime(CLOCK_MONOTONIC, &end);
+                break;
+                case 301:
+                Frame_count--;
+                goto capture_over;
             }
+            drop_frame += (dqbuf.sequence-last_sequence-1);
             bytesused_biggest = dqbuf.bytesused > bytesused_biggest ? dqbuf.bytesused : bytesused_biggest;
-            bytesused_smallest = dqbuf.bytesused < bytesused_smallest ? dqbuf.bytesused : bytesused_biggest;
-            bytesused_total += dqbuf.bytesused; 
-            printf("Frame %d: index=%u,bytesused=%u\n",Frame_count,dqbuf.index,dqbuf.bytesused);
-        
+            bytesused_smallest = dqbuf.bytesused < bytesused_smallest ? dqbuf.bytesused : bytesused_smallest;
+            bytesused_total += dqbuf.bytesused;
+            
+            printf("Frame %d: index=%u,sequence=%u,bytesused=%u,dropframe=%u\n",Frame_count,dqbuf.index,dqbuf.sequence,dqbuf.bytesused,(dqbuf.sequence-last_sequence-1));
+            last_sequence = dqbuf.sequence;
+
+            usleep(delay_us);
+
             if(xioctl(fd,VIDIOC_QBUF,&dqbuf) < 0)
             {
                 perror("queue buffer");
                 goto out_streamoff;               
             }
+            clock_gettime(CLOCK_MONOTONIC, &cost_time2);
+            printf("handle this frame spend:%.2f(ms)\n",((double)cost_time2.tv_sec-cost_time1.tv_sec+(cost_time2.tv_nsec-cost_time1.tv_nsec)/1000000000.0)*1000);
+            cost_time_total += ((double)cost_time2.tv_sec-cost_time1.tv_sec+(cost_time2.tv_nsec-cost_time1.tv_nsec)/1000000000.0)*1000; 
         }
         if(errno != EAGAIN)
         {
             perror("dqbuf");
             goto out_streamoff;
-
         }
     }
+capture_over:
     total_time = (double)(end.tv_sec - start.tv_sec) + (end.tv_nsec - start.tv_nsec)/ 1000000000.0;
     fps = (Frame_count+1)/total_time;
     average_bytesused = (double)bytesused_total/(Frame_count+1);
-    biterate = (double)(bytesused_total*8)/1000000/total_time;
-    printf("Total frame: %d,Time cost:%.2f,Fps:%.2f,Average bytesused:%.2f,Biggest bytesused:%u,Smallest bytesused:%u,Average bitrate:%.2f(Mbps)\n",Frame_count+1,total_time,fps,average_bytesused,bytesused_biggest,bytesused_smallest,biterate);
+    biterate = (double)(bytesused_total*8.0)/1000000/total_time;
+    printf("\n\n\nnumber of buffer:%u,additional block time when handle 1 frame:%u(ms)\n",req.count,delay_us/1000);
+    printf("Total frame: %d,Time cost:%.2f,Fps:%.2f,Average bytesused:%.2f,Biggest bytesused:%u,Smallest bytesused:%u,Average bitrate:%.2f(Mbps),Total drop frame:%u,Average time to handle 1 farme:%2f(ms)\n",Frame_count+1,total_time,fps,average_bytesused,bytesused_biggest,bytesused_smallest,biterate,drop_frame,cost_time_total/(double)(Frame_count+1));
 
 
 #ifdef STORAGE_SINGLE_JPEG
@@ -355,9 +382,9 @@ out_freealloc:
     free(video_buffers);
 
     req.count = 0;
-    if(xioctl(fd,VIDIOC_QUERYBUF,&req) < 0)
+    if(xioctl(fd,VIDIOC_REQBUFS,&req) < 0)
     {
-        perror("query buffer release");
+        perror("release buffers");
         ret = EXIT_FAILURE;    
     } 
 out_close:
@@ -368,5 +395,6 @@ out_close:
     }
 exit: 
     printf("Resources released.\n");
+    printf("=================================================\n\n\n\n\n");
     return ret;
 }

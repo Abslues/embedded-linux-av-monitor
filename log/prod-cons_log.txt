@@ -1,0 +1,3388 @@
+=================================================
+Driver:uvcvideo
+Device:Web Camera
+
+
+Current format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+Current Fps: 30.00
+
+
+Request format:
+    Pixelformat: MJPEG
+    Resoulution: 640x480
+    Bytes per line: ...
+    Image size: ...
+Real format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+
+
+Request Fps: 30.00
+Real Fps: 30.00
+Requested buffers: 4
+Allocated buffers: 4
+
+
+Buffer[0]:
+    Length:614400
+    Offset:0
+    Address0x76db6000
+
+
+Buffer[1]:
+    Length:614400
+    Offset:614400
+    Address0x76d20000
+
+
+Buffer[2]:
+    Length:614400
+    Offset:1228800
+    Address0x76c8a000
+
+
+Buffer[3]:
+    Length:614400
+    Offset:1843200
+    Address0x76bf4000
+All buffers mapped successfully.
+queue buffer0
+queue buffer1
+queue buffer2
+queue buffer3
+start stream...
+Frame 0: index=0,sequence=0,bytesused=93440,dropframe=0
+handle this frame spend:0.55(ms)
+Frame 1: index=1,sequence=1,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 2: index=2,sequence=2,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 3: index=3,sequence=3,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 4: index=0,sequence=4,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 5: index=1,sequence=5,bytesused=92160,dropframe=0
+handle this frame spend:1.07(ms)
+Frame 6: index=2,sequence=6,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 7: index=3,sequence=7,bytesused=93440,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 8: index=0,sequence=8,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 9: index=1,sequence=9,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 10: index=2,sequence=10,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 11: index=3,sequence=11,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 12: index=0,sequence=12,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 13: index=1,sequence=13,bytesused=92160,dropframe=0
+handle this frame spend:0.29(ms)
+Frame 14: index=2,sequence=14,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 15: index=3,sequence=15,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 16: index=0,sequence=16,bytesused=92160,dropframe=0
+handle this frame spend:0.37(ms)
+Frame 17: index=1,sequence=17,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 18: index=2,sequence=18,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 19: index=3,sequence=19,bytesused=92160,dropframe=0
+handle this frame spend:0.42(ms)
+Frame 20: index=0,sequence=20,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 21: index=1,sequence=21,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 22: index=2,sequence=22,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 23: index=3,sequence=23,bytesused=92160,dropframe=0
+handle this frame spend:0.34(ms)
+Frame 24: index=0,sequence=24,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 25: index=1,sequence=25,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 26: index=2,sequence=26,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 27: index=3,sequence=27,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 28: index=0,sequence=28,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 29: index=1,sequence=29,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 30: index=2,sequence=30,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 31: index=3,sequence=31,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 32: index=0,sequence=32,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 33: index=1,sequence=33,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 34: index=2,sequence=34,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 35: index=3,sequence=35,bytesused=92160,dropframe=0
+handle this frame spend:0.50(ms)
+Frame 36: index=0,sequence=36,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 37: index=1,sequence=37,bytesused=92160,dropframe=0
+handle this frame spend:0.28(ms)
+Frame 38: index=2,sequence=38,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 39: index=3,sequence=39,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 40: index=0,sequence=40,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 41: index=1,sequence=41,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 42: index=2,sequence=42,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 43: index=3,sequence=43,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 44: index=0,sequence=44,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 45: index=1,sequence=45,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 46: index=2,sequence=46,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 47: index=3,sequence=47,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 48: index=0,sequence=48,bytesused=92160,dropframe=0
+handle this frame spend:0.26(ms)
+Frame 49: index=1,sequence=49,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 50: index=2,sequence=50,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 51: index=3,sequence=51,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 52: index=0,sequence=52,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 53: index=1,sequence=53,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 54: index=2,sequence=54,bytesused=92160,dropframe=0
+handle this frame spend:0.31(ms)
+Frame 55: index=3,sequence=55,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 56: index=0,sequence=56,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 57: index=1,sequence=57,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 58: index=2,sequence=58,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 59: index=3,sequence=59,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 60: index=0,sequence=60,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 61: index=1,sequence=61,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 62: index=2,sequence=62,bytesused=90880,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 63: index=3,sequence=63,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 64: index=0,sequence=64,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 65: index=1,sequence=65,bytesused=90880,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 66: index=2,sequence=66,bytesused=90880,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 67: index=3,sequence=67,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 68: index=0,sequence=68,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 69: index=1,sequence=69,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 70: index=2,sequence=70,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 71: index=3,sequence=71,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 72: index=0,sequence=72,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 73: index=1,sequence=73,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 74: index=2,sequence=74,bytesused=92160,dropframe=0
+handle this frame spend:0.28(ms)
+Frame 75: index=3,sequence=75,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 76: index=0,sequence=76,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 77: index=1,sequence=77,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 78: index=2,sequence=78,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 79: index=3,sequence=79,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 80: index=0,sequence=80,bytesused=92160,dropframe=0
+handle this frame spend:0.49(ms)
+Frame 81: index=1,sequence=81,bytesused=92160,dropframe=0
+handle this frame spend:0.38(ms)
+Frame 82: index=2,sequence=82,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 83: index=3,sequence=83,bytesused=92160,dropframe=0
+handle this frame spend:0.27(ms)
+Frame 84: index=0,sequence=84,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 85: index=1,sequence=85,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 86: index=2,sequence=86,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 87: index=3,sequence=87,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 88: index=0,sequence=88,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 89: index=1,sequence=89,bytesused=92160,dropframe=0
+handle this frame spend:0.46(ms)
+Frame 90: index=2,sequence=90,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 91: index=3,sequence=91,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 92: index=0,sequence=92,bytesused=92160,dropframe=0
+handle this frame spend:0.34(ms)
+Frame 93: index=1,sequence=93,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 94: index=2,sequence=94,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 95: index=3,sequence=95,bytesused=92160,dropframe=0
+handle this frame spend:0.27(ms)
+Frame 96: index=0,sequence=96,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 97: index=1,sequence=97,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 98: index=2,sequence=98,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 99: index=3,sequence=99,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 100: index=0,sequence=100,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 101: index=1,sequence=101,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 102: index=2,sequence=102,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 103: index=3,sequence=103,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 104: index=0,sequence=104,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 105: index=1,sequence=105,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 106: index=2,sequence=106,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 107: index=3,sequence=107,bytesused=92160,dropframe=0
+handle this frame spend:0.28(ms)
+Frame 108: index=0,sequence=108,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 109: index=1,sequence=109,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 110: index=2,sequence=110,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 111: index=3,sequence=111,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 112: index=0,sequence=112,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 113: index=1,sequence=113,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 114: index=2,sequence=114,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 115: index=3,sequence=115,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 116: index=0,sequence=116,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 117: index=1,sequence=117,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 118: index=2,sequence=118,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 119: index=3,sequence=119,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 120: index=0,sequence=120,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 121: index=1,sequence=121,bytesused=92160,dropframe=0
+handle this frame spend:0.42(ms)
+Frame 122: index=2,sequence=122,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 123: index=3,sequence=123,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 124: index=0,sequence=124,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 125: index=1,sequence=125,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 126: index=2,sequence=126,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 127: index=3,sequence=127,bytesused=90880,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 128: index=0,sequence=128,bytesused=90880,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 129: index=1,sequence=129,bytesused=90880,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 130: index=2,sequence=130,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 131: index=3,sequence=131,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 132: index=0,sequence=132,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 133: index=1,sequence=133,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 134: index=2,sequence=134,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 135: index=3,sequence=135,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 136: index=0,sequence=136,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 137: index=1,sequence=137,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 138: index=2,sequence=138,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 139: index=3,sequence=139,bytesused=92160,dropframe=0
+handle this frame spend:0.34(ms)
+Frame 140: index=0,sequence=140,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 141: index=1,sequence=141,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 142: index=2,sequence=142,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 143: index=3,sequence=143,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 144: index=0,sequence=144,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 145: index=1,sequence=145,bytesused=90880,dropframe=0
+handle this frame spend:0.26(ms)
+Frame 146: index=2,sequence=146,bytesused=90880,dropframe=0
+handle this frame spend:0.32(ms)
+Frame 147: index=3,sequence=147,bytesused=90880,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 148: index=0,sequence=148,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 149: index=1,sequence=149,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 150: index=2,sequence=150,bytesused=92160,dropframe=0
+handle this frame spend:0.28(ms)
+Frame 151: index=3,sequence=151,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 152: index=0,sequence=152,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 153: index=1,sequence=153,bytesused=90880,dropframe=0
+handle this frame spend:0.37(ms)
+Frame 154: index=2,sequence=154,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 155: index=3,sequence=155,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 156: index=0,sequence=156,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 157: index=1,sequence=157,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 158: index=2,sequence=158,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 159: index=3,sequence=159,bytesused=92160,dropframe=0
+handle this frame spend:0.26(ms)
+Frame 160: index=0,sequence=160,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 161: index=1,sequence=161,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 162: index=2,sequence=162,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 163: index=3,sequence=163,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 164: index=0,sequence=164,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 165: index=1,sequence=165,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 166: index=2,sequence=166,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 167: index=3,sequence=167,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 168: index=0,sequence=168,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 169: index=1,sequence=169,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 170: index=2,sequence=170,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 171: index=3,sequence=171,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 172: index=0,sequence=172,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 173: index=1,sequence=173,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 174: index=2,sequence=174,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 175: index=3,sequence=175,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 176: index=0,sequence=176,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 177: index=1,sequence=177,bytesused=90880,dropframe=0
+handle this frame spend:0.50(ms)
+Frame 178: index=2,sequence=178,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 179: index=3,sequence=179,bytesused=90880,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 180: index=0,sequence=180,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 181: index=1,sequence=181,bytesused=90880,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 182: index=2,sequence=182,bytesused=90880,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 183: index=3,sequence=183,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 184: index=0,sequence=184,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 185: index=1,sequence=185,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 186: index=2,sequence=186,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 187: index=3,sequence=187,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 188: index=0,sequence=188,bytesused=90880,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 189: index=1,sequence=189,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 190: index=2,sequence=190,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 191: index=3,sequence=191,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 192: index=0,sequence=192,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 193: index=1,sequence=193,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 194: index=2,sequence=194,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 195: index=3,sequence=195,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 196: index=0,sequence=196,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 197: index=1,sequence=197,bytesused=92160,dropframe=0
+handle this frame spend:0.37(ms)
+Frame 198: index=2,sequence=198,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 199: index=3,sequence=199,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 200: index=0,sequence=200,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 201: index=1,sequence=201,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 202: index=2,sequence=202,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 203: index=3,sequence=203,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 204: index=0,sequence=204,bytesused=92160,dropframe=0
+handle this frame spend:0.38(ms)
+Frame 205: index=1,sequence=205,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 206: index=2,sequence=206,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 207: index=3,sequence=207,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 208: index=0,sequence=208,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 209: index=1,sequence=209,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 210: index=2,sequence=210,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 211: index=3,sequence=211,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 212: index=0,sequence=212,bytesused=92160,dropframe=0
+handle this frame spend:0.38(ms)
+Frame 213: index=1,sequence=213,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 214: index=2,sequence=214,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 215: index=3,sequence=215,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 216: index=0,sequence=216,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 217: index=1,sequence=217,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 218: index=2,sequence=218,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 219: index=3,sequence=219,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 220: index=0,sequence=220,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 221: index=1,sequence=221,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 222: index=2,sequence=222,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 223: index=3,sequence=223,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 224: index=0,sequence=224,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 225: index=1,sequence=225,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 226: index=2,sequence=226,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 227: index=3,sequence=227,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 228: index=0,sequence=228,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 229: index=1,sequence=229,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 230: index=2,sequence=230,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 231: index=3,sequence=231,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 232: index=0,sequence=232,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 233: index=1,sequence=233,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 234: index=2,sequence=234,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 235: index=3,sequence=235,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 236: index=0,sequence=236,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 237: index=1,sequence=237,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 238: index=2,sequence=238,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 239: index=3,sequence=239,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 240: index=0,sequence=240,bytesused=93440,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 241: index=1,sequence=241,bytesused=93440,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 242: index=2,sequence=242,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 243: index=3,sequence=243,bytesused=93440,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 244: index=0,sequence=244,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 245: index=1,sequence=245,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 246: index=2,sequence=246,bytesused=93440,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 247: index=3,sequence=247,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 248: index=0,sequence=248,bytesused=93440,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 249: index=1,sequence=249,bytesused=93440,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 250: index=2,sequence=250,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 251: index=3,sequence=251,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 252: index=0,sequence=252,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 253: index=1,sequence=253,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 254: index=2,sequence=254,bytesused=93440,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 255: index=3,sequence=255,bytesused=92160,dropframe=0
+handle this frame spend:0.26(ms)
+Frame 256: index=0,sequence=256,bytesused=93440,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 257: index=1,sequence=257,bytesused=93440,dropframe=0
+handle this frame spend:0.48(ms)
+Frame 258: index=2,sequence=258,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 259: index=3,sequence=259,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 260: index=0,sequence=260,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 261: index=1,sequence=261,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 262: index=2,sequence=262,bytesused=93440,dropframe=0
+handle this frame spend:0.34(ms)
+Frame 263: index=3,sequence=263,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 264: index=0,sequence=264,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 265: index=1,sequence=265,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 266: index=2,sequence=266,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 267: index=3,sequence=267,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 268: index=0,sequence=268,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 269: index=1,sequence=269,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 270: index=2,sequence=270,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 271: index=3,sequence=271,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 272: index=0,sequence=272,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 273: index=1,sequence=273,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 274: index=2,sequence=274,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 275: index=3,sequence=275,bytesused=92160,dropframe=0
+handle this frame spend:0.25(ms)
+Frame 276: index=0,sequence=276,bytesused=92160,dropframe=0
+handle this frame spend:0.27(ms)
+Frame 277: index=1,sequence=277,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 278: index=2,sequence=278,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 279: index=3,sequence=279,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 280: index=0,sequence=280,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 281: index=1,sequence=281,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 282: index=2,sequence=282,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 283: index=3,sequence=283,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 284: index=0,sequence=284,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 285: index=1,sequence=285,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 286: index=2,sequence=286,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 287: index=3,sequence=287,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 288: index=0,sequence=288,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 289: index=1,sequence=289,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 290: index=2,sequence=290,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 291: index=3,sequence=291,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 292: index=0,sequence=292,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 293: index=1,sequence=293,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 294: index=2,sequence=294,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 295: index=3,sequence=295,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 296: index=0,sequence=296,bytesused=92160,dropframe=0
+handle this frame spend:0.24(ms)
+Frame 297: index=1,sequence=297,bytesused=92160,dropframe=0
+handle this frame spend:0.22(ms)
+Frame 298: index=2,sequence=298,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+Frame 299: index=3,sequence=299,bytesused=92160,dropframe=0
+handle this frame spend:0.29(ms)
+Frame 300: index=0,sequence=300,bytesused=92160,dropframe=0
+handle this frame spend:0.23(ms)
+
+
+
+number of buffer:4,additional block time when handle 1 frame:0(ms)
+Total frame: 301,Time cost:10.29,Fps:29.24,Average bytesused:92155.75,Biggest bytesused:93440,Smallest bytesused:90880,Average bitrate:21.56(Mbps),Total drop frame:0,Average time to handle 1 farme:0.247857(ms)
+Resources released.
+=================================================
+
+
+
+
+=================================================
+Driver:uvcvideo
+Device:Web Camera
+
+
+Current format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+Current Fps: 30.00
+
+
+Request format:
+    Pixelformat: MJPEG
+    Resoulution: 640x480
+    Bytes per line: ...
+    Image size: ...
+Real format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+
+
+Request Fps: 30.00
+Real Fps: 30.00
+Requested buffers: 4
+Allocated buffers: 4
+
+
+Buffer[0]:
+    Length:614400
+    Offset:0
+    Address0x76dbf000
+
+
+Buffer[1]:
+    Length:614400
+    Offset:614400
+    Address0x76d29000
+
+
+Buffer[2]:
+    Length:614400
+    Offset:1228800
+    Address0x76c93000
+
+
+Buffer[3]:
+    Length:614400
+    Offset:1843200
+    Address0x76bfd000
+All buffers mapped successfully.
+queue buffer0
+queue buffer1
+queue buffer2
+queue buffer3
+start stream...
+Frame 0: index=0,sequence=0,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 1: index=1,sequence=1,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 2: index=2,sequence=2,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 3: index=3,sequence=3,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 4: index=0,sequence=4,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 5: index=1,sequence=5,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 6: index=2,sequence=6,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 7: index=3,sequence=7,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 8: index=0,sequence=8,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 9: index=1,sequence=9,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 10: index=2,sequence=10,bytesused=98560,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 11: index=3,sequence=11,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 12: index=0,sequence=12,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 13: index=1,sequence=13,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 14: index=2,sequence=14,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 15: index=3,sequence=15,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 16: index=0,sequence=16,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 17: index=1,sequence=17,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 18: index=2,sequence=18,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 19: index=3,sequence=19,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 20: index=0,sequence=20,bytesused=98560,dropframe=0
+handle this frame spend:10.40(ms)
+Frame 21: index=1,sequence=21,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 22: index=2,sequence=22,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 23: index=3,sequence=23,bytesused=98560,dropframe=0
+handle this frame spend:10.30(ms)
+Frame 24: index=0,sequence=24,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 25: index=1,sequence=25,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 26: index=2,sequence=26,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 27: index=3,sequence=27,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 28: index=0,sequence=28,bytesused=98560,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 29: index=1,sequence=29,bytesused=98560,dropframe=0
+handle this frame spend:10.24(ms)
+Frame 30: index=2,sequence=30,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 31: index=3,sequence=31,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 32: index=0,sequence=32,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 33: index=1,sequence=33,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 34: index=2,sequence=34,bytesused=98560,dropframe=0
+handle this frame spend:10.30(ms)
+Frame 35: index=3,sequence=35,bytesused=98560,dropframe=0
+handle this frame spend:10.58(ms)
+Frame 36: index=0,sequence=36,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 37: index=1,sequence=37,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 38: index=2,sequence=38,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 39: index=3,sequence=39,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 40: index=0,sequence=40,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 41: index=1,sequence=41,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 42: index=2,sequence=42,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 43: index=3,sequence=43,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 44: index=0,sequence=44,bytesused=98560,dropframe=0
+handle this frame spend:10.24(ms)
+Frame 45: index=1,sequence=45,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 46: index=2,sequence=46,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 47: index=3,sequence=47,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 48: index=0,sequence=48,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 49: index=1,sequence=49,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 50: index=2,sequence=50,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 51: index=3,sequence=51,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 52: index=0,sequence=52,bytesused=98560,dropframe=0
+handle this frame spend:10.30(ms)
+Frame 53: index=1,sequence=53,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 54: index=2,sequence=54,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 55: index=3,sequence=55,bytesused=98560,dropframe=0
+handle this frame spend:10.35(ms)
+Frame 56: index=0,sequence=56,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 57: index=1,sequence=57,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 58: index=2,sequence=58,bytesused=97280,dropframe=0
+handle this frame spend:10.40(ms)
+Frame 59: index=3,sequence=59,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 60: index=0,sequence=60,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 61: index=1,sequence=61,bytesused=97280,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 62: index=2,sequence=62,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 63: index=3,sequence=63,bytesused=97280,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 64: index=0,sequence=64,bytesused=97280,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 65: index=1,sequence=65,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 66: index=2,sequence=66,bytesused=97280,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 67: index=3,sequence=67,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 68: index=0,sequence=68,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 69: index=1,sequence=69,bytesused=97280,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 70: index=2,sequence=70,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 71: index=3,sequence=71,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 72: index=0,sequence=72,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 73: index=1,sequence=73,bytesused=97280,dropframe=0
+handle this frame spend:10.32(ms)
+Frame 74: index=2,sequence=74,bytesused=97280,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 75: index=3,sequence=75,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 76: index=0,sequence=76,bytesused=97280,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 77: index=1,sequence=77,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 78: index=2,sequence=78,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 79: index=3,sequence=79,bytesused=97280,dropframe=0
+handle this frame spend:10.48(ms)
+Frame 80: index=0,sequence=80,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 81: index=1,sequence=81,bytesused=97280,dropframe=0
+handle this frame spend:10.32(ms)
+Frame 82: index=2,sequence=82,bytesused=97280,dropframe=0
+handle this frame spend:10.24(ms)
+Frame 83: index=3,sequence=83,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 84: index=0,sequence=84,bytesused=97280,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 85: index=1,sequence=85,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 86: index=2,sequence=86,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 87: index=3,sequence=87,bytesused=97280,dropframe=0
+handle this frame spend:10.44(ms)
+Frame 88: index=0,sequence=88,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 89: index=1,sequence=89,bytesused=96000,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 90: index=2,sequence=90,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 91: index=3,sequence=91,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 92: index=0,sequence=92,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 93: index=1,sequence=93,bytesused=97280,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 94: index=2,sequence=94,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 95: index=3,sequence=95,bytesused=97280,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 96: index=0,sequence=96,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 97: index=1,sequence=97,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 98: index=2,sequence=98,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 99: index=3,sequence=99,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 100: index=0,sequence=100,bytesused=98560,dropframe=0
+handle this frame spend:10.18(ms)
+Frame 101: index=1,sequence=101,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 102: index=2,sequence=102,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 103: index=3,sequence=103,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 104: index=0,sequence=104,bytesused=98560,dropframe=0
+handle this frame spend:10.32(ms)
+Frame 105: index=1,sequence=105,bytesused=98560,dropframe=0
+handle this frame spend:11.06(ms)
+Frame 106: index=2,sequence=106,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 107: index=3,sequence=107,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 108: index=0,sequence=108,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 109: index=1,sequence=109,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 110: index=2,sequence=110,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 111: index=3,sequence=111,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 112: index=0,sequence=112,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 113: index=1,sequence=113,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 114: index=2,sequence=114,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 115: index=3,sequence=115,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 116: index=0,sequence=116,bytesused=98560,dropframe=0
+handle this frame spend:10.37(ms)
+Frame 117: index=1,sequence=117,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 118: index=2,sequence=118,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 119: index=3,sequence=119,bytesused=98560,dropframe=0
+handle this frame spend:10.49(ms)
+Frame 120: index=0,sequence=120,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 121: index=1,sequence=121,bytesused=97280,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 122: index=2,sequence=122,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 123: index=3,sequence=123,bytesused=97280,dropframe=0
+handle this frame spend:10.47(ms)
+Frame 124: index=0,sequence=124,bytesused=97280,dropframe=0
+handle this frame spend:10.24(ms)
+Frame 125: index=1,sequence=125,bytesused=97280,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 126: index=2,sequence=126,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 127: index=3,sequence=127,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 128: index=0,sequence=128,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 129: index=1,sequence=129,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 130: index=2,sequence=130,bytesused=97280,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 131: index=3,sequence=131,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 132: index=0,sequence=132,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 133: index=1,sequence=133,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 134: index=2,sequence=134,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 135: index=3,sequence=135,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 136: index=0,sequence=136,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 137: index=1,sequence=137,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 138: index=2,sequence=138,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 139: index=3,sequence=139,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 140: index=0,sequence=140,bytesused=98560,dropframe=0
+handle this frame spend:10.40(ms)
+Frame 141: index=1,sequence=141,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 142: index=2,sequence=142,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 143: index=3,sequence=143,bytesused=98560,dropframe=0
+handle this frame spend:11.06(ms)
+Frame 144: index=0,sequence=144,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 145: index=1,sequence=145,bytesused=97280,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 146: index=2,sequence=146,bytesused=97280,dropframe=0
+handle this frame spend:10.24(ms)
+Frame 147: index=3,sequence=147,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 148: index=0,sequence=148,bytesused=97280,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 149: index=1,sequence=149,bytesused=98560,dropframe=0
+handle this frame spend:10.24(ms)
+Frame 150: index=2,sequence=150,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 151: index=3,sequence=151,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 152: index=0,sequence=152,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 153: index=1,sequence=153,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 154: index=2,sequence=154,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 155: index=3,sequence=155,bytesused=98560,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 156: index=0,sequence=156,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 157: index=1,sequence=157,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 158: index=2,sequence=158,bytesused=98560,dropframe=0
+handle this frame spend:10.18(ms)
+Frame 159: index=3,sequence=159,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 160: index=0,sequence=160,bytesused=98560,dropframe=0
+handle this frame spend:10.32(ms)
+Frame 161: index=1,sequence=161,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 162: index=2,sequence=162,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 163: index=3,sequence=163,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 164: index=0,sequence=164,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 165: index=1,sequence=165,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 166: index=2,sequence=166,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 167: index=3,sequence=167,bytesused=98560,dropframe=0
+handle this frame spend:10.70(ms)
+Frame 168: index=0,sequence=168,bytesused=98560,dropframe=0
+handle this frame spend:10.30(ms)
+Frame 169: index=1,sequence=169,bytesused=98560,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 170: index=2,sequence=170,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 171: index=3,sequence=171,bytesused=98560,dropframe=0
+handle this frame spend:10.33(ms)
+Frame 172: index=0,sequence=172,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 173: index=1,sequence=173,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 174: index=2,sequence=174,bytesused=98560,dropframe=0
+handle this frame spend:10.41(ms)
+Frame 175: index=3,sequence=175,bytesused=98560,dropframe=0
+handle this frame spend:10.90(ms)
+Frame 176: index=0,sequence=176,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 177: index=1,sequence=177,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 178: index=2,sequence=178,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 179: index=3,sequence=179,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 180: index=0,sequence=180,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 181: index=1,sequence=181,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 182: index=2,sequence=182,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 183: index=3,sequence=183,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 184: index=0,sequence=184,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 185: index=1,sequence=185,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 186: index=2,sequence=186,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 187: index=3,sequence=187,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 188: index=0,sequence=188,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 189: index=1,sequence=189,bytesused=98560,dropframe=0
+handle this frame spend:10.53(ms)
+Frame 190: index=2,sequence=190,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 191: index=3,sequence=191,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 192: index=0,sequence=192,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 193: index=1,sequence=193,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 194: index=2,sequence=194,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 195: index=3,sequence=195,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 196: index=0,sequence=196,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 197: index=1,sequence=197,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 198: index=2,sequence=198,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 199: index=3,sequence=199,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 200: index=0,sequence=200,bytesused=98560,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 201: index=1,sequence=201,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 202: index=2,sequence=202,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 203: index=3,sequence=203,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 204: index=0,sequence=204,bytesused=98560,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 205: index=1,sequence=205,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 206: index=2,sequence=206,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 207: index=3,sequence=207,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 208: index=0,sequence=208,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 209: index=1,sequence=209,bytesused=98560,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 210: index=2,sequence=210,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 211: index=3,sequence=211,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 212: index=0,sequence=212,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 213: index=1,sequence=213,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 214: index=2,sequence=214,bytesused=98560,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 215: index=3,sequence=215,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 216: index=0,sequence=216,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 217: index=1,sequence=217,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 218: index=2,sequence=218,bytesused=98560,dropframe=0
+handle this frame spend:10.30(ms)
+Frame 219: index=3,sequence=219,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 220: index=0,sequence=220,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 221: index=1,sequence=221,bytesused=98560,dropframe=0
+handle this frame spend:10.37(ms)
+Frame 222: index=2,sequence=222,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 223: index=3,sequence=223,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 224: index=0,sequence=224,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 225: index=1,sequence=225,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 226: index=2,sequence=226,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 227: index=3,sequence=227,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 228: index=0,sequence=228,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 229: index=1,sequence=229,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 230: index=2,sequence=230,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 231: index=3,sequence=231,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 232: index=0,sequence=232,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 233: index=1,sequence=233,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 234: index=2,sequence=234,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 235: index=3,sequence=235,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 236: index=0,sequence=236,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 237: index=1,sequence=237,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 238: index=2,sequence=238,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 239: index=3,sequence=239,bytesused=98560,dropframe=0
+handle this frame spend:10.34(ms)
+Frame 240: index=0,sequence=240,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 241: index=1,sequence=241,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 242: index=2,sequence=242,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 243: index=3,sequence=243,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 244: index=0,sequence=244,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 245: index=1,sequence=245,bytesused=98560,dropframe=0
+handle this frame spend:11.18(ms)
+Frame 246: index=2,sequence=246,bytesused=98560,dropframe=0
+handle this frame spend:10.41(ms)
+Frame 247: index=3,sequence=247,bytesused=98560,dropframe=0
+handle this frame spend:10.30(ms)
+Frame 248: index=0,sequence=248,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 249: index=1,sequence=249,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 250: index=2,sequence=250,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 251: index=3,sequence=251,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 252: index=0,sequence=252,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 253: index=1,sequence=253,bytesused=98560,dropframe=0
+handle this frame spend:10.38(ms)
+Frame 254: index=2,sequence=254,bytesused=98560,dropframe=0
+handle this frame spend:10.48(ms)
+Frame 255: index=3,sequence=255,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 256: index=0,sequence=256,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 257: index=1,sequence=257,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 258: index=2,sequence=258,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 259: index=3,sequence=259,bytesused=98560,dropframe=0
+handle this frame spend:10.40(ms)
+Frame 260: index=0,sequence=260,bytesused=98560,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 261: index=1,sequence=261,bytesused=97280,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 262: index=2,sequence=262,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 263: index=3,sequence=263,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 264: index=0,sequence=264,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 265: index=1,sequence=265,bytesused=97280,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 266: index=2,sequence=266,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 267: index=3,sequence=267,bytesused=97280,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 268: index=0,sequence=268,bytesused=97280,dropframe=0
+handle this frame spend:10.26(ms)
+Frame 269: index=1,sequence=269,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 270: index=2,sequence=270,bytesused=97280,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 271: index=3,sequence=271,bytesused=98560,dropframe=0
+handle this frame spend:10.27(ms)
+Frame 272: index=0,sequence=272,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 273: index=1,sequence=273,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 274: index=2,sequence=274,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 275: index=3,sequence=275,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 276: index=0,sequence=276,bytesused=98560,dropframe=0
+handle this frame spend:10.29(ms)
+Frame 277: index=1,sequence=277,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 278: index=2,sequence=278,bytesused=97280,dropframe=0
+handle this frame spend:10.23(ms)
+Frame 279: index=3,sequence=279,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 280: index=0,sequence=280,bytesused=97280,dropframe=0
+handle this frame spend:11.03(ms)
+Frame 281: index=1,sequence=281,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 282: index=2,sequence=282,bytesused=97280,dropframe=0
+handle this frame spend:10.30(ms)
+Frame 283: index=3,sequence=283,bytesused=98560,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 284: index=0,sequence=284,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 285: index=1,sequence=285,bytesused=98560,dropframe=0
+handle this frame spend:10.31(ms)
+Frame 286: index=2,sequence=286,bytesused=98560,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 287: index=3,sequence=287,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 288: index=0,sequence=288,bytesused=98560,dropframe=0
+handle this frame spend:10.22(ms)
+Frame 289: index=1,sequence=289,bytesused=97280,dropframe=0
+handle this frame spend:10.21(ms)
+Frame 290: index=2,sequence=290,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 291: index=3,sequence=291,bytesused=98560,dropframe=0
+handle this frame spend:10.33(ms)
+Frame 292: index=0,sequence=292,bytesused=98560,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 293: index=1,sequence=293,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 294: index=2,sequence=294,bytesused=98560,dropframe=0
+handle this frame spend:10.28(ms)
+Frame 295: index=3,sequence=295,bytesused=98560,dropframe=0
+handle this frame spend:10.18(ms)
+Frame 296: index=0,sequence=296,bytesused=97280,dropframe=0
+handle this frame spend:10.20(ms)
+Frame 297: index=1,sequence=297,bytesused=98560,dropframe=0
+handle this frame spend:10.37(ms)
+Frame 298: index=2,sequence=298,bytesused=97280,dropframe=0
+handle this frame spend:10.19(ms)
+Frame 299: index=3,sequence=299,bytesused=97280,dropframe=0
+handle this frame spend:10.25(ms)
+Frame 300: index=0,sequence=300,bytesused=97280,dropframe=0
+handle this frame spend:10.28(ms)
+
+
+
+number of buffer:4,additional block time when handle 1 frame:10(ms)
+Total frame: 301,Time cost:10.29,Fps:29.24,Average bytesused:98253.82,Biggest bytesused:98560,Smallest bytesused:96000,Average bitrate:22.99(Mbps),Total drop frame:0,Average time to handle 1 farme:10.266425(ms)
+Resources released.
+=================================================
+
+
+
+
+=================================================
+Driver:uvcvideo
+Device:Web Camera
+
+
+Current format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+Current Fps: 30.00
+
+
+Request format:
+    Pixelformat: MJPEG
+    Resoulution: 640x480
+    Bytes per line: ...
+    Image size: ...
+Real format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+
+
+Request Fps: 30.00
+Real Fps: 30.00
+Requested buffers: 4
+Allocated buffers: 4
+
+
+Buffer[0]:
+    Length:614400
+    Offset:0
+    Address0x76d54000
+
+
+Buffer[1]:
+    Length:614400
+    Offset:614400
+    Address0x76cbe000
+
+
+Buffer[2]:
+    Length:614400
+    Offset:1228800
+    Address0x76c28000
+
+
+Buffer[3]:
+    Length:614400
+    Offset:1843200
+    Address0x76b92000
+All buffers mapped successfully.
+queue buffer0
+queue buffer1
+queue buffer2
+queue buffer3
+start stream...
+Frame 0: index=0,sequence=0,bytesused=99840,dropframe=0
+handle this frame spend:50.32(ms)
+Frame 1: index=1,sequence=1,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 2: index=2,sequence=2,bytesused=99840,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 3: index=3,sequence=3,bytesused=99840,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 4: index=0,sequence=4,bytesused=99840,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 5: index=1,sequence=5,bytesused=98560,dropframe=0
+handle this frame spend:50.18(ms)
+Frame 6: index=2,sequence=6,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 7: index=3,sequence=7,bytesused=99840,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 8: index=0,sequence=9,bytesused=98560,dropframe=1
+handle this frame spend:50.18(ms)
+Frame 9: index=1,sequence=10,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 10: index=2,sequence=12,bytesused=99840,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 11: index=3,sequence=13,bytesused=99840,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 12: index=0,sequence=14,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 13: index=1,sequence=16,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 14: index=2,sequence=17,bytesused=99840,dropframe=0
+handle this frame spend:50.39(ms)
+Frame 15: index=3,sequence=19,bytesused=98560,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 16: index=0,sequence=20,bytesused=98560,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 17: index=1,sequence=22,bytesused=97280,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 18: index=2,sequence=23,bytesused=97280,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 19: index=3,sequence=25,bytesused=97280,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 20: index=0,sequence=26,bytesused=96000,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 21: index=1,sequence=28,bytesused=96000,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 22: index=2,sequence=29,bytesused=96000,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 23: index=3,sequence=31,bytesused=97280,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 24: index=0,sequence=32,bytesused=97280,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 25: index=1,sequence=34,bytesused=97280,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 26: index=2,sequence=35,bytesused=97280,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 27: index=3,sequence=36,bytesused=97280,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 28: index=0,sequence=38,bytesused=97280,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 29: index=1,sequence=39,bytesused=97280,dropframe=0
+handle this frame spend:50.49(ms)
+Frame 30: index=2,sequence=41,bytesused=97280,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 31: index=3,sequence=42,bytesused=97280,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 32: index=0,sequence=44,bytesused=97280,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 33: index=1,sequence=45,bytesused=97280,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 34: index=2,sequence=47,bytesused=97280,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 35: index=3,sequence=48,bytesused=97280,dropframe=0
+handle this frame spend:50.70(ms)
+Frame 36: index=0,sequence=50,bytesused=98560,dropframe=1
+handle this frame spend:50.18(ms)
+Frame 37: index=1,sequence=51,bytesused=98560,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 38: index=2,sequence=53,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 39: index=3,sequence=54,bytesused=98560,dropframe=0
+handle this frame spend:50.44(ms)
+Frame 40: index=0,sequence=56,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 41: index=1,sequence=57,bytesused=98560,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 42: index=2,sequence=59,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 43: index=3,sequence=60,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 44: index=0,sequence=61,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 45: index=1,sequence=63,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 46: index=2,sequence=64,bytesused=97280,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 47: index=3,sequence=66,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 48: index=0,sequence=67,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 49: index=1,sequence=69,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 50: index=2,sequence=70,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 51: index=3,sequence=72,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 52: index=0,sequence=73,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 53: index=1,sequence=75,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 54: index=2,sequence=76,bytesused=98560,dropframe=0
+handle this frame spend:50.33(ms)
+Frame 55: index=3,sequence=78,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 56: index=0,sequence=79,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 57: index=1,sequence=81,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 58: index=2,sequence=82,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 59: index=3,sequence=83,bytesused=98560,dropframe=0
+handle this frame spend:50.29(ms)
+Frame 60: index=0,sequence=85,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 61: index=1,sequence=86,bytesused=98560,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 62: index=2,sequence=88,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 63: index=3,sequence=89,bytesused=98560,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 64: index=0,sequence=91,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 65: index=1,sequence=92,bytesused=98560,dropframe=0
+handle this frame spend:50.38(ms)
+Frame 66: index=2,sequence=94,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 67: index=3,sequence=95,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 68: index=0,sequence=97,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 69: index=1,sequence=98,bytesused=98560,dropframe=0
+handle this frame spend:50.53(ms)
+Frame 70: index=2,sequence=100,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 71: index=3,sequence=101,bytesused=98560,dropframe=0
+handle this frame spend:50.48(ms)
+Frame 72: index=0,sequence=103,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 73: index=1,sequence=104,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 74: index=2,sequence=105,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 75: index=3,sequence=107,bytesused=97280,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 76: index=0,sequence=108,bytesused=96000,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 77: index=1,sequence=110,bytesused=96000,dropframe=1
+handle this frame spend:50.45(ms)
+Frame 78: index=2,sequence=111,bytesused=96000,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 79: index=3,sequence=113,bytesused=96000,dropframe=1
+handle this frame spend:50.55(ms)
+Frame 80: index=0,sequence=114,bytesused=97280,dropframe=0
+handle this frame spend:50.34(ms)
+Frame 81: index=1,sequence=116,bytesused=97280,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 82: index=2,sequence=117,bytesused=97280,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 83: index=3,sequence=119,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 84: index=0,sequence=120,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 85: index=1,sequence=122,bytesused=98560,dropframe=1
+handle this frame spend:50.35(ms)
+Frame 86: index=2,sequence=123,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 87: index=3,sequence=125,bytesused=98560,dropframe=1
+handle this frame spend:50.34(ms)
+Frame 88: index=0,sequence=126,bytesused=97280,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 89: index=1,sequence=127,bytesused=98560,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 90: index=2,sequence=129,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 91: index=3,sequence=130,bytesused=98560,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 92: index=0,sequence=132,bytesused=98560,dropframe=1
+handle this frame spend:50.35(ms)
+Frame 93: index=1,sequence=133,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 94: index=2,sequence=135,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 95: index=3,sequence=136,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 96: index=0,sequence=138,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 97: index=1,sequence=139,bytesused=98560,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 98: index=2,sequence=141,bytesused=98560,dropframe=1
+handle this frame spend:50.18(ms)
+Frame 99: index=3,sequence=142,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 100: index=0,sequence=144,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 101: index=1,sequence=145,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 102: index=2,sequence=147,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 103: index=3,sequence=148,bytesused=98560,dropframe=0
+handle this frame spend:51.30(ms)
+Frame 104: index=0,sequence=149,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 105: index=1,sequence=151,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 106: index=2,sequence=152,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 107: index=3,sequence=154,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 108: index=0,sequence=155,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 109: index=1,sequence=157,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 110: index=2,sequence=158,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 111: index=3,sequence=160,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 112: index=0,sequence=161,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 113: index=1,sequence=163,bytesused=98560,dropframe=1
+handle this frame spend:50.52(ms)
+Frame 114: index=2,sequence=164,bytesused=98560,dropframe=0
+handle this frame spend:50.18(ms)
+Frame 115: index=3,sequence=166,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 116: index=0,sequence=167,bytesused=98560,dropframe=0
+handle this frame spend:50.37(ms)
+Frame 117: index=1,sequence=169,bytesused=98560,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 118: index=2,sequence=170,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 119: index=3,sequence=172,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 120: index=0,sequence=173,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 121: index=1,sequence=174,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 122: index=2,sequence=176,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 123: index=3,sequence=177,bytesused=98560,dropframe=0
+handle this frame spend:50.54(ms)
+Frame 124: index=0,sequence=179,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 125: index=1,sequence=180,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 126: index=2,sequence=182,bytesused=98560,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 127: index=3,sequence=183,bytesused=98560,dropframe=0
+handle this frame spend:50.36(ms)
+Frame 128: index=0,sequence=185,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 129: index=1,sequence=186,bytesused=98560,dropframe=0
+handle this frame spend:50.29(ms)
+Frame 130: index=2,sequence=188,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 131: index=3,sequence=189,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 132: index=0,sequence=191,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 133: index=1,sequence=192,bytesused=98560,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 134: index=2,sequence=194,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 135: index=3,sequence=195,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 136: index=0,sequence=196,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 137: index=1,sequence=198,bytesused=97280,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 138: index=2,sequence=199,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 139: index=3,sequence=201,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 140: index=0,sequence=202,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 141: index=1,sequence=204,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 142: index=2,sequence=205,bytesused=98560,dropframe=0
+handle this frame spend:50.30(ms)
+Frame 143: index=3,sequence=207,bytesused=97280,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 144: index=0,sequence=208,bytesused=98560,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 145: index=1,sequence=210,bytesused=98560,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 146: index=2,sequence=211,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 147: index=3,sequence=213,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 148: index=0,sequence=214,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 149: index=1,sequence=216,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 150: index=2,sequence=217,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 151: index=3,sequence=218,bytesused=98560,dropframe=0
+handle this frame spend:50.67(ms)
+Frame 152: index=0,sequence=220,bytesused=98560,dropframe=1
+handle this frame spend:50.18(ms)
+Frame 153: index=1,sequence=221,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 154: index=2,sequence=223,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 155: index=3,sequence=224,bytesused=98560,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 156: index=0,sequence=226,bytesused=98560,dropframe=1
+handle this frame spend:50.32(ms)
+Frame 157: index=1,sequence=227,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 158: index=2,sequence=229,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 159: index=3,sequence=230,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 160: index=0,sequence=232,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 161: index=1,sequence=233,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 162: index=2,sequence=235,bytesused=97280,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 163: index=3,sequence=236,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 164: index=0,sequence=238,bytesused=97280,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 165: index=1,sequence=239,bytesused=97280,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 166: index=2,sequence=240,bytesused=98560,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 167: index=3,sequence=242,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 168: index=0,sequence=243,bytesused=97280,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 169: index=1,sequence=245,bytesused=97280,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 170: index=2,sequence=246,bytesused=97280,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 171: index=3,sequence=248,bytesused=97280,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 172: index=0,sequence=249,bytesused=98560,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 173: index=1,sequence=251,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 174: index=2,sequence=252,bytesused=98560,dropframe=0
+handle this frame spend:50.29(ms)
+Frame 175: index=3,sequence=254,bytesused=98560,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 176: index=0,sequence=255,bytesused=98560,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 177: index=1,sequence=257,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 178: index=2,sequence=258,bytesused=98560,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 179: index=3,sequence=260,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 180: index=0,sequence=261,bytesused=98560,dropframe=0
+handle this frame spend:50.39(ms)
+Frame 181: index=1,sequence=262,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 182: index=2,sequence=264,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 183: index=3,sequence=265,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 184: index=0,sequence=267,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 185: index=1,sequence=268,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 186: index=2,sequence=270,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 187: index=3,sequence=271,bytesused=98560,dropframe=0
+handle this frame spend:50.38(ms)
+Frame 188: index=0,sequence=273,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 189: index=1,sequence=274,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 190: index=2,sequence=276,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 191: index=3,sequence=277,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 192: index=0,sequence=279,bytesused=98560,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 193: index=1,sequence=280,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 194: index=2,sequence=282,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 195: index=3,sequence=283,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 196: index=0,sequence=284,bytesused=98560,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 197: index=1,sequence=286,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 198: index=2,sequence=287,bytesused=98560,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 199: index=3,sequence=289,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 200: index=0,sequence=290,bytesused=98560,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 201: index=1,sequence=292,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 202: index=2,sequence=293,bytesused=98560,dropframe=0
+handle this frame spend:50.50(ms)
+Frame 203: index=3,sequence=295,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 204: index=0,sequence=296,bytesused=98560,dropframe=0
+handle this frame spend:50.30(ms)
+Frame 205: index=1,sequence=298,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 206: index=2,sequence=299,bytesused=98560,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 207: index=3,sequence=301,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 208: index=0,sequence=302,bytesused=98560,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 209: index=1,sequence=304,bytesused=98560,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 210: index=2,sequence=305,bytesused=98560,dropframe=0
+handle this frame spend:50.64(ms)
+Frame 211: index=3,sequence=306,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 212: index=0,sequence=308,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 213: index=1,sequence=309,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 214: index=2,sequence=311,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 215: index=3,sequence=312,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 216: index=0,sequence=314,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 217: index=1,sequence=315,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 218: index=2,sequence=317,bytesused=98560,dropframe=1
+handle this frame spend:50.44(ms)
+Frame 219: index=3,sequence=318,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 220: index=0,sequence=320,bytesused=98560,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 221: index=1,sequence=321,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 222: index=2,sequence=323,bytesused=98560,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 223: index=3,sequence=324,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 224: index=0,sequence=326,bytesused=98560,dropframe=1
+handle this frame spend:50.44(ms)
+Frame 225: index=1,sequence=327,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 226: index=2,sequence=328,bytesused=98560,dropframe=0
+handle this frame spend:50.49(ms)
+Frame 227: index=3,sequence=330,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 228: index=0,sequence=331,bytesused=98560,dropframe=0
+handle this frame spend:50.31(ms)
+Frame 229: index=1,sequence=333,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 230: index=2,sequence=334,bytesused=98560,dropframe=0
+handle this frame spend:50.43(ms)
+Frame 231: index=3,sequence=336,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 232: index=0,sequence=337,bytesused=98560,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 233: index=1,sequence=339,bytesused=98560,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 234: index=2,sequence=340,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 235: index=3,sequence=342,bytesused=98560,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 236: index=0,sequence=343,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 237: index=1,sequence=345,bytesused=98560,dropframe=1
+handle this frame spend:50.33(ms)
+Frame 238: index=2,sequence=346,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 239: index=3,sequence=348,bytesused=98560,dropframe=1
+handle this frame spend:50.30(ms)
+Frame 240: index=0,sequence=349,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 241: index=1,sequence=351,bytesused=98560,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 242: index=2,sequence=352,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 243: index=3,sequence=353,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 244: index=0,sequence=355,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 245: index=1,sequence=356,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 246: index=2,sequence=358,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 247: index=3,sequence=359,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 248: index=0,sequence=361,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 249: index=1,sequence=362,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 250: index=2,sequence=364,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 251: index=3,sequence=365,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 252: index=0,sequence=367,bytesused=98560,dropframe=1
+handle this frame spend:51.94(ms)
+Frame 253: index=1,sequence=368,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 254: index=2,sequence=370,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 255: index=3,sequence=371,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 256: index=0,sequence=373,bytesused=98560,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 257: index=1,sequence=374,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 258: index=2,sequence=375,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 259: index=3,sequence=377,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 260: index=0,sequence=378,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 261: index=1,sequence=380,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 262: index=2,sequence=381,bytesused=98560,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 263: index=3,sequence=383,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 264: index=0,sequence=384,bytesused=98560,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 265: index=1,sequence=386,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 266: index=2,sequence=387,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 267: index=3,sequence=389,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 268: index=0,sequence=390,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 269: index=1,sequence=392,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 270: index=2,sequence=393,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 271: index=3,sequence=395,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 272: index=0,sequence=396,bytesused=98560,dropframe=0
+handle this frame spend:50.51(ms)
+Frame 273: index=1,sequence=397,bytesused=98560,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 274: index=2,sequence=399,bytesused=98560,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 275: index=3,sequence=400,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 276: index=0,sequence=402,bytesused=98560,dropframe=1
+handle this frame spend:50.43(ms)
+Frame 277: index=1,sequence=403,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 278: index=2,sequence=405,bytesused=98560,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 279: index=3,sequence=406,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 280: index=0,sequence=408,bytesused=98560,dropframe=1
+handle this frame spend:51.19(ms)
+Frame 281: index=1,sequence=409,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 282: index=2,sequence=411,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 283: index=3,sequence=412,bytesused=98560,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 284: index=0,sequence=414,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 285: index=1,sequence=415,bytesused=97280,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 286: index=2,sequence=417,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 287: index=3,sequence=418,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 288: index=0,sequence=420,bytesused=98560,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 289: index=1,sequence=421,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 290: index=2,sequence=422,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 291: index=3,sequence=424,bytesused=98560,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 292: index=0,sequence=425,bytesused=98560,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 293: index=1,sequence=427,bytesused=98560,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 294: index=2,sequence=428,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 295: index=3,sequence=430,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 296: index=0,sequence=431,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 297: index=1,sequence=433,bytesused=97280,dropframe=1
+handle this frame spend:50.52(ms)
+Frame 298: index=2,sequence=434,bytesused=98560,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 299: index=3,sequence=436,bytesused=98560,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 300: index=0,sequence=437,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+
+
+
+number of buffer:4,additional block time when handle 1 frame:50(ms)
+Total frame: 301,Time cost:15.10,Fps:19.93,Average bytesused:98394.15,Biggest bytesused:99840,Smallest bytesused:96000,Average bitrate:15.69(Mbps),Total drop frame:137,Average time to handle 1 farme:50.258976(ms)
+Resources released.
+=================================================
+
+
+
+
+=================================================
+Driver:uvcvideo
+Device:Web Camera
+
+
+Current format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+Current Fps: 30.00
+
+
+Request format:
+    Pixelformat: MJPEG
+    Resoulution: 640x480
+    Bytes per line: ...
+    Image size: ...
+Real format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+
+
+Request Fps: 30.00
+Real Fps: 30.00
+Requested buffers: 4
+Allocated buffers: 4
+
+
+Buffer[0]:
+    Length:614400
+    Offset:0
+    Address0x76d04000
+
+
+Buffer[1]:
+    Length:614400
+    Offset:614400
+    Address0x76c6e000
+
+
+Buffer[2]:
+    Length:614400
+    Offset:1228800
+    Address0x76bd8000
+
+
+Buffer[3]:
+    Length:614400
+    Offset:1843200
+    Address0x76b42000
+All buffers mapped successfully.
+queue buffer0
+queue buffer1
+queue buffer2
+queue buffer3
+start stream...
+Frame 0: index=0,sequence=0,bytesused=102400,dropframe=0
+handle this frame spend:100.31(ms)
+Frame 1: index=1,sequence=1,bytesused=102400,dropframe=0
+handle this frame spend:100.22(ms)
+Frame 2: index=2,sequence=2,bytesused=102400,dropframe=0
+handle this frame spend:100.23(ms)
+Frame 3: index=3,sequence=3,bytesused=102400,dropframe=0
+handle this frame spend:100.24(ms)
+Frame 4: index=0,sequence=4,bytesused=102400,dropframe=0
+handle this frame spend:100.24(ms)
+Frame 5: index=1,sequence=7,bytesused=102400,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 6: index=2,sequence=10,bytesused=101120,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 7: index=3,sequence=13,bytesused=99840,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 8: index=0,sequence=16,bytesused=99840,dropframe=2
+handle this frame spend:101.77(ms)
+Frame 9: index=1,sequence=19,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 10: index=2,sequence=22,bytesused=101120,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 11: index=3,sequence=25,bytesused=99840,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 12: index=0,sequence=28,bytesused=99840,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 13: index=1,sequence=31,bytesused=101120,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 14: index=2,sequence=34,bytesused=101120,dropframe=2
+handle this frame spend:100.33(ms)
+Frame 15: index=3,sequence=36,bytesused=99840,dropframe=1
+handle this frame spend:100.29(ms)
+Frame 16: index=0,sequence=39,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 17: index=1,sequence=42,bytesused=101120,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 18: index=2,sequence=45,bytesused=101120,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 19: index=3,sequence=48,bytesused=101120,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 20: index=0,sequence=51,bytesused=101120,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 21: index=1,sequence=54,bytesused=102400,dropframe=2
+handle this frame spend:100.29(ms)
+Frame 22: index=2,sequence=57,bytesused=101120,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 23: index=3,sequence=60,bytesused=101120,dropframe=2
+handle this frame spend:100.34(ms)
+Frame 24: index=0,sequence=63,bytesused=101120,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 25: index=1,sequence=66,bytesused=99840,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 26: index=2,sequence=69,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 27: index=3,sequence=72,bytesused=99840,dropframe=2
+handle this frame spend:101.03(ms)
+Frame 28: index=0,sequence=74,bytesused=99840,dropframe=1
+handle this frame spend:100.22(ms)
+Frame 29: index=1,sequence=77,bytesused=101120,dropframe=2
+handle this frame spend:100.31(ms)
+Frame 30: index=2,sequence=80,bytesused=101120,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 31: index=3,sequence=83,bytesused=99840,dropframe=2
+handle this frame spend:100.28(ms)
+Frame 32: index=0,sequence=86,bytesused=99840,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 33: index=1,sequence=89,bytesused=99840,dropframe=2
+handle this frame spend:101.02(ms)
+Frame 34: index=2,sequence=92,bytesused=101120,dropframe=2
+handle this frame spend:100.54(ms)
+Frame 35: index=3,sequence=95,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 36: index=0,sequence=98,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 37: index=1,sequence=101,bytesused=99840,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 38: index=2,sequence=104,bytesused=99840,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 39: index=3,sequence=107,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 40: index=0,sequence=110,bytesused=101120,dropframe=2
+handle this frame spend:100.35(ms)
+Frame 41: index=1,sequence=113,bytesused=101120,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 42: index=2,sequence=115,bytesused=99840,dropframe=1
+handle this frame spend:100.21(ms)
+Frame 43: index=3,sequence=118,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 44: index=0,sequence=121,bytesused=101120,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 45: index=1,sequence=124,bytesused=101120,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 46: index=2,sequence=127,bytesused=101120,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 47: index=3,sequence=130,bytesused=101120,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 48: index=0,sequence=133,bytesused=101120,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 49: index=1,sequence=136,bytesused=101120,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 50: index=2,sequence=139,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 51: index=3,sequence=142,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 52: index=0,sequence=145,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 53: index=1,sequence=148,bytesused=99840,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 54: index=2,sequence=151,bytesused=99840,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 55: index=3,sequence=153,bytesused=99840,dropframe=1
+handle this frame spend:100.19(ms)
+Frame 56: index=0,sequence=156,bytesused=99840,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 57: index=1,sequence=159,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 58: index=2,sequence=162,bytesused=99840,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 59: index=3,sequence=165,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 60: index=0,sequence=168,bytesused=101120,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 61: index=1,sequence=171,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 62: index=2,sequence=174,bytesused=101120,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 63: index=3,sequence=177,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 64: index=0,sequence=180,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 65: index=1,sequence=183,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 66: index=2,sequence=186,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 67: index=3,sequence=189,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 68: index=0,sequence=191,bytesused=101120,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 69: index=1,sequence=194,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 70: index=2,sequence=197,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 71: index=3,sequence=200,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 72: index=0,sequence=203,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 73: index=1,sequence=206,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 74: index=2,sequence=209,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 75: index=3,sequence=212,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 76: index=0,sequence=215,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 77: index=1,sequence=218,bytesused=101120,dropframe=2
+handle this frame spend:100.48(ms)
+Frame 78: index=2,sequence=221,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 79: index=3,sequence=224,bytesused=101120,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 80: index=0,sequence=227,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 81: index=1,sequence=229,bytesused=101120,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 82: index=2,sequence=232,bytesused=101120,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 83: index=3,sequence=235,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 84: index=0,sequence=238,bytesused=101120,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 85: index=1,sequence=241,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 86: index=2,sequence=244,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 87: index=3,sequence=247,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 88: index=0,sequence=250,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 89: index=1,sequence=253,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 90: index=2,sequence=256,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 91: index=3,sequence=259,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 92: index=0,sequence=262,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 93: index=1,sequence=265,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 94: index=2,sequence=267,bytesused=101120,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 95: index=3,sequence=270,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 96: index=0,sequence=273,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 97: index=1,sequence=276,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 98: index=2,sequence=279,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 99: index=3,sequence=282,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 100: index=0,sequence=285,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 101: index=1,sequence=288,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 102: index=2,sequence=291,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 103: index=3,sequence=294,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 104: index=0,sequence=297,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 105: index=1,sequence=300,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 106: index=2,sequence=303,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 107: index=3,sequence=305,bytesused=101120,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 108: index=0,sequence=308,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 109: index=1,sequence=311,bytesused=99840,dropframe=2
+handle this frame spend:100.17(ms)
+Frame 110: index=2,sequence=314,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 111: index=3,sequence=317,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 112: index=0,sequence=320,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 113: index=1,sequence=323,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 114: index=2,sequence=326,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 115: index=3,sequence=329,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 116: index=0,sequence=332,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 117: index=1,sequence=335,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 118: index=2,sequence=338,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 119: index=3,sequence=341,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 120: index=0,sequence=343,bytesused=99840,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 121: index=1,sequence=346,bytesused=99840,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 122: index=2,sequence=349,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 123: index=3,sequence=352,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 124: index=0,sequence=355,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 125: index=1,sequence=358,bytesused=99840,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 126: index=2,sequence=361,bytesused=101120,dropframe=2
+handle this frame spend:100.17(ms)
+Frame 127: index=3,sequence=364,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 128: index=0,sequence=367,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 129: index=1,sequence=370,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 130: index=2,sequence=373,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 131: index=3,sequence=376,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 132: index=0,sequence=379,bytesused=103680,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 133: index=1,sequence=381,bytesused=103680,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 134: index=2,sequence=384,bytesused=103680,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 135: index=3,sequence=387,bytesused=103680,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 136: index=0,sequence=390,bytesused=103680,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 137: index=1,sequence=393,bytesused=103680,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 138: index=2,sequence=396,bytesused=103680,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 139: index=3,sequence=399,bytesused=103680,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 140: index=0,sequence=402,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 141: index=1,sequence=405,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 142: index=2,sequence=408,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 143: index=3,sequence=411,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 144: index=0,sequence=414,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 145: index=1,sequence=417,bytesused=103680,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 146: index=2,sequence=419,bytesused=103680,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 147: index=3,sequence=422,bytesused=103680,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 148: index=0,sequence=425,bytesused=103680,dropframe=2
+handle this frame spend:100.17(ms)
+Frame 149: index=1,sequence=428,bytesused=103680,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 150: index=2,sequence=431,bytesused=103680,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 151: index=3,sequence=434,bytesused=103680,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 152: index=0,sequence=437,bytesused=103680,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 153: index=1,sequence=440,bytesused=102400,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 154: index=2,sequence=443,bytesused=102400,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 155: index=3,sequence=446,bytesused=102400,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 156: index=0,sequence=449,bytesused=102400,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 157: index=1,sequence=452,bytesused=102400,dropframe=2
+handle this frame spend:100.37(ms)
+Frame 158: index=2,sequence=455,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 159: index=3,sequence=457,bytesused=102400,dropframe=1
+handle this frame spend:100.22(ms)
+Frame 160: index=0,sequence=460,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 161: index=1,sequence=463,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 162: index=2,sequence=466,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 163: index=3,sequence=469,bytesused=102400,dropframe=2
+handle this frame spend:100.49(ms)
+Frame 164: index=0,sequence=472,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 165: index=1,sequence=475,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 166: index=2,sequence=478,bytesused=103680,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 167: index=3,sequence=481,bytesused=103680,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 168: index=0,sequence=484,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 169: index=1,sequence=487,bytesused=102400,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 170: index=2,sequence=490,bytesused=102400,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 171: index=3,sequence=493,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 172: index=0,sequence=495,bytesused=102400,dropframe=1
+handle this frame spend:100.19(ms)
+Frame 173: index=1,sequence=498,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 174: index=2,sequence=501,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 175: index=3,sequence=504,bytesused=101120,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 176: index=0,sequence=507,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 177: index=1,sequence=510,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 178: index=2,sequence=513,bytesused=103680,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 179: index=3,sequence=516,bytesused=101120,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 180: index=0,sequence=519,bytesused=101120,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 181: index=1,sequence=522,bytesused=101120,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 182: index=2,sequence=525,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 183: index=3,sequence=528,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 184: index=0,sequence=531,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 185: index=1,sequence=533,bytesused=101120,dropframe=1
+handle this frame spend:100.19(ms)
+Frame 186: index=2,sequence=536,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 187: index=3,sequence=539,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 188: index=0,sequence=542,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 189: index=1,sequence=545,bytesused=102400,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 190: index=2,sequence=548,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 191: index=3,sequence=551,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 192: index=0,sequence=554,bytesused=99840,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 193: index=1,sequence=557,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 194: index=2,sequence=560,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 195: index=3,sequence=563,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 196: index=0,sequence=566,bytesused=102400,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 197: index=1,sequence=569,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 198: index=2,sequence=571,bytesused=103680,dropframe=1
+handle this frame spend:100.18(ms)
+Frame 199: index=3,sequence=574,bytesused=103680,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 200: index=0,sequence=577,bytesused=104960,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 201: index=1,sequence=580,bytesused=106240,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 202: index=2,sequence=583,bytesused=106240,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 203: index=3,sequence=586,bytesused=104960,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 204: index=0,sequence=589,bytesused=103680,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 205: index=1,sequence=592,bytesused=103680,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 206: index=2,sequence=595,bytesused=102400,dropframe=2
+handle this frame spend:100.47(ms)
+Frame 207: index=3,sequence=598,bytesused=102400,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 208: index=0,sequence=601,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 209: index=1,sequence=604,bytesused=99840,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 210: index=2,sequence=607,bytesused=101120,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 211: index=3,sequence=609,bytesused=101120,dropframe=1
+handle this frame spend:100.25(ms)
+Frame 212: index=0,sequence=612,bytesused=101120,dropframe=2
+handle this frame spend:100.18(ms)
+Frame 213: index=1,sequence=615,bytesused=101120,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 214: index=2,sequence=618,bytesused=99840,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 215: index=3,sequence=621,bytesused=99840,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 216: index=0,sequence=624,bytesused=99840,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 217: index=1,sequence=627,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 218: index=2,sequence=630,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 219: index=3,sequence=633,bytesused=98560,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 220: index=0,sequence=636,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 221: index=1,sequence=639,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 222: index=2,sequence=642,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 223: index=3,sequence=644,bytesused=98560,dropframe=1
+handle this frame spend:100.19(ms)
+Frame 224: index=0,sequence=647,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 225: index=1,sequence=650,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 226: index=2,sequence=653,bytesused=98560,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 227: index=3,sequence=656,bytesused=98560,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 228: index=0,sequence=659,bytesused=98560,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 229: index=1,sequence=662,bytesused=98560,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 230: index=2,sequence=665,bytesused=98560,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 231: index=3,sequence=668,bytesused=97280,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 232: index=0,sequence=671,bytesused=97280,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 233: index=1,sequence=674,bytesused=98560,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 234: index=2,sequence=677,bytesused=98560,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 235: index=3,sequence=680,bytesused=97280,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 236: index=0,sequence=682,bytesused=97280,dropframe=1
+handle this frame spend:100.25(ms)
+Frame 237: index=1,sequence=685,bytesused=97280,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 238: index=2,sequence=688,bytesused=97280,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 239: index=3,sequence=691,bytesused=98560,dropframe=2
+handle this frame spend:100.37(ms)
+Frame 240: index=0,sequence=694,bytesused=98560,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 241: index=1,sequence=697,bytesused=98560,dropframe=2
+handle this frame spend:100.38(ms)
+Frame 242: index=2,sequence=700,bytesused=98560,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 243: index=3,sequence=703,bytesused=98560,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 244: index=0,sequence=706,bytesused=97280,dropframe=2
+handle this frame spend:100.28(ms)
+Frame 245: index=1,sequence=709,bytesused=97280,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 246: index=2,sequence=712,bytesused=97280,dropframe=2
+handle this frame spend:100.28(ms)
+Frame 247: index=3,sequence=715,bytesused=97280,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 248: index=0,sequence=718,bytesused=97280,dropframe=2
+handle this frame spend:100.28(ms)
+Frame 249: index=1,sequence=721,bytesused=97280,dropframe=2
+handle this frame spend:100.61(ms)
+Frame 250: index=2,sequence=723,bytesused=97280,dropframe=1
+handle this frame spend:100.26(ms)
+Frame 251: index=3,sequence=726,bytesused=98560,dropframe=2
+handle this frame spend:100.28(ms)
+Frame 252: index=0,sequence=729,bytesused=97280,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 253: index=1,sequence=732,bytesused=97280,dropframe=2
+handle this frame spend:100.31(ms)
+Frame 254: index=2,sequence=735,bytesused=97280,dropframe=2
+handle this frame spend:100.38(ms)
+Frame 255: index=3,sequence=738,bytesused=97280,dropframe=2
+handle this frame spend:100.19(ms)
+Frame 256: index=0,sequence=741,bytesused=97280,dropframe=2
+handle this frame spend:100.21(ms)
+Frame 257: index=1,sequence=744,bytesused=97280,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 258: index=2,sequence=747,bytesused=97280,dropframe=2
+handle this frame spend:100.22(ms)
+Frame 259: index=3,sequence=750,bytesused=97280,dropframe=2
+handle this frame spend:100.23(ms)
+Frame 260: index=0,sequence=753,bytesused=97280,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 261: index=1,sequence=756,bytesused=97280,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 262: index=2,sequence=759,bytesused=97280,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 263: index=3,sequence=761,bytesused=97280,dropframe=1
+handle this frame spend:100.25(ms)
+Frame 264: index=0,sequence=764,bytesused=97280,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 265: index=1,sequence=767,bytesused=97280,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 266: index=2,sequence=770,bytesused=97280,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 267: index=3,sequence=773,bytesused=98560,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 268: index=0,sequence=776,bytesused=97280,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 269: index=1,sequence=779,bytesused=97280,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 270: index=2,sequence=782,bytesused=97280,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 271: index=3,sequence=785,bytesused=97280,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 272: index=0,sequence=788,bytesused=97280,dropframe=2
+handle this frame spend:100.53(ms)
+Frame 273: index=1,sequence=791,bytesused=97280,dropframe=2
+handle this frame spend:100.24(ms)
+Frame 274: index=2,sequence=794,bytesused=97280,dropframe=2
+handle this frame spend:100.28(ms)
+Frame 275: index=3,sequence=797,bytesused=97280,dropframe=2
+handle this frame spend:100.29(ms)
+Frame 276: index=0,sequence=799,bytesused=97280,dropframe=1
+handle this frame spend:100.25(ms)
+Frame 277: index=1,sequence=802,bytesused=97280,dropframe=2
+handle this frame spend:100.34(ms)
+Frame 278: index=2,sequence=805,bytesused=98560,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 279: index=3,sequence=808,bytesused=98560,dropframe=2
+handle this frame spend:100.29(ms)
+Frame 280: index=0,sequence=811,bytesused=98560,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 281: index=1,sequence=814,bytesused=98560,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 282: index=2,sequence=817,bytesused=98560,dropframe=2
+handle this frame spend:100.47(ms)
+Frame 283: index=3,sequence=820,bytesused=101120,dropframe=2
+handle this frame spend:100.20(ms)
+Frame 284: index=0,sequence=823,bytesused=98560,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 285: index=1,sequence=826,bytesused=99840,dropframe=2
+handle this frame spend:100.46(ms)
+Frame 286: index=2,sequence=829,bytesused=99840,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 287: index=3,sequence=832,bytesused=102400,dropframe=2
+handle this frame spend:100.44(ms)
+Frame 288: index=0,sequence=835,bytesused=103680,dropframe=2
+handle this frame spend:100.25(ms)
+Frame 289: index=1,sequence=838,bytesused=99840,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 290: index=2,sequence=840,bytesused=98560,dropframe=1
+handle this frame spend:100.24(ms)
+Frame 291: index=3,sequence=843,bytesused=98560,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 292: index=0,sequence=846,bytesused=98560,dropframe=2
+handle this frame spend:100.64(ms)
+Frame 293: index=1,sequence=849,bytesused=98560,dropframe=2
+handle this frame spend:100.34(ms)
+Frame 294: index=2,sequence=852,bytesused=97280,dropframe=2
+handle this frame spend:100.26(ms)
+Frame 295: index=3,sequence=855,bytesused=97280,dropframe=2
+handle this frame spend:100.35(ms)
+Frame 296: index=0,sequence=858,bytesused=98560,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 297: index=1,sequence=861,bytesused=98560,dropframe=2
+handle this frame spend:100.27(ms)
+Frame 298: index=2,sequence=864,bytesused=99840,dropframe=2
+handle this frame spend:100.29(ms)
+Frame 299: index=3,sequence=867,bytesused=99840,dropframe=2
+handle this frame spend:100.45(ms)
+Frame 300: index=0,sequence=870,bytesused=101120,dropframe=2
+handle this frame spend:100.32(ms)
+
+
+
+number of buffer:4,additional block time when handle 1 frame:100(ms)
+Total frame: 301,Time cost:30.10,Fps:10.00,Average bytesused:100562.92,Biggest bytesused:106240,Smallest bytesused:97280,Average bitrate:8.05(Mbps),Total drop frame:570,Average time to handle 1 farme:100.238595(ms)
+Resources released.
+=================================================
+
+
+
+
+=================================================
+Driver:uvcvideo
+Device:Web Camera
+
+
+Current format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+Current Fps: 30.00
+
+
+Request format:
+    Pixelformat: MJPEG
+    Resoulution: 640x480
+    Bytes per line: ...
+    Image size: ...
+Real format:
+    Pixelformat: MJPG
+    Resoulution: 640x480
+    Bytes per line: 0
+    Image size: 614400
+
+
+Request Fps: 30.00
+Real Fps: 30.00
+Requested buffers: 8
+Allocated buffers: 8
+
+
+Buffer[0]:
+    Length:614400
+    Offset:0
+    Address0x76dbf000
+
+
+Buffer[1]:
+    Length:614400
+    Offset:614400
+    Address0x76d29000
+
+
+Buffer[2]:
+    Length:614400
+    Offset:1228800
+    Address0x76c93000
+
+
+Buffer[3]:
+    Length:614400
+    Offset:1843200
+    Address0x76bfd000
+
+
+Buffer[4]:
+    Length:614400
+    Offset:2457600
+    Address0x76b67000
+
+
+Buffer[5]:
+    Length:614400
+    Offset:3072000
+    Address0x76ad1000
+
+
+Buffer[6]:
+    Length:614400
+    Offset:3686400
+    Address0x76a3b000
+
+
+Buffer[7]:
+    Length:614400
+    Offset:4300800
+    Address0x769a5000
+All buffers mapped successfully.
+queue buffer0
+queue buffer1
+queue buffer2
+queue buffer3
+queue buffer4
+queue buffer5
+queue buffer6
+queue buffer7
+start stream...
+Frame 0: index=0,sequence=0,bytesused=93440,dropframe=0
+handle this frame spend:50.30(ms)
+Frame 1: index=1,sequence=1,bytesused=93440,dropframe=0
+handle this frame spend:51.08(ms)
+Frame 2: index=2,sequence=2,bytesused=93440,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 3: index=3,sequence=3,bytesused=94720,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 4: index=4,sequence=4,bytesused=96000,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 5: index=5,sequence=5,bytesused=97280,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 6: index=6,sequence=6,bytesused=98560,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 7: index=7,sequence=7,bytesused=97280,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 8: index=0,sequence=8,bytesused=97280,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 9: index=1,sequence=9,bytesused=96000,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 10: index=2,sequence=10,bytesused=96000,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 11: index=3,sequence=11,bytesused=97280,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 12: index=4,sequence=12,bytesused=99840,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 13: index=5,sequence=13,bytesused=101120,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 14: index=6,sequence=14,bytesused=102400,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 15: index=7,sequence=15,bytesused=102400,dropframe=0
+handle this frame spend:50.30(ms)
+Frame 16: index=0,sequence=16,bytesused=102400,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 17: index=1,sequence=17,bytesused=102400,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 18: index=2,sequence=18,bytesused=102400,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 19: index=3,sequence=19,bytesused=102400,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 20: index=4,sequence=20,bytesused=102400,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 21: index=5,sequence=22,bytesused=102400,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 22: index=6,sequence=23,bytesused=102400,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 23: index=7,sequence=25,bytesused=103680,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 24: index=0,sequence=26,bytesused=103680,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 25: index=1,sequence=28,bytesused=103680,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 26: index=2,sequence=29,bytesused=103680,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 27: index=3,sequence=31,bytesused=103680,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 28: index=4,sequence=32,bytesused=103680,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 29: index=5,sequence=34,bytesused=103680,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 30: index=6,sequence=35,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 31: index=7,sequence=37,bytesused=103680,dropframe=1
+handle this frame spend:50.53(ms)
+Frame 32: index=0,sequence=38,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 33: index=1,sequence=39,bytesused=103680,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 34: index=2,sequence=41,bytesused=103680,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 35: index=3,sequence=42,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 36: index=4,sequence=44,bytesused=104960,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 37: index=5,sequence=45,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 38: index=6,sequence=47,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 39: index=7,sequence=48,bytesused=104960,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 40: index=0,sequence=50,bytesused=103680,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 41: index=1,sequence=51,bytesused=103680,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 42: index=2,sequence=53,bytesused=104960,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 43: index=3,sequence=54,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 44: index=4,sequence=56,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 45: index=5,sequence=57,bytesused=104960,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 46: index=6,sequence=59,bytesused=104960,dropframe=1
+handle this frame spend:50.34(ms)
+Frame 47: index=7,sequence=60,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 48: index=0,sequence=61,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 49: index=1,sequence=63,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 50: index=2,sequence=64,bytesused=104960,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 51: index=3,sequence=66,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 52: index=4,sequence=67,bytesused=103680,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 53: index=5,sequence=69,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 54: index=6,sequence=70,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 55: index=7,sequence=72,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 56: index=0,sequence=73,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 57: index=1,sequence=75,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 58: index=2,sequence=76,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 59: index=3,sequence=78,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 60: index=4,sequence=79,bytesused=104960,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 61: index=5,sequence=81,bytesused=103680,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 62: index=6,sequence=82,bytesused=103680,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 63: index=7,sequence=83,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 64: index=0,sequence=85,bytesused=104960,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 65: index=1,sequence=86,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 66: index=2,sequence=88,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 67: index=3,sequence=89,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 68: index=4,sequence=91,bytesused=104960,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 69: index=5,sequence=92,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 70: index=6,sequence=94,bytesused=104960,dropframe=1
+handle this frame spend:50.31(ms)
+Frame 71: index=7,sequence=95,bytesused=104960,dropframe=0
+handle this frame spend:50.18(ms)
+Frame 72: index=0,sequence=97,bytesused=104960,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 73: index=1,sequence=98,bytesused=104960,dropframe=0
+handle this frame spend:50.18(ms)
+Frame 74: index=2,sequence=100,bytesused=104960,dropframe=1
+handle this frame spend:50.29(ms)
+Frame 75: index=3,sequence=101,bytesused=103680,dropframe=0
+handle this frame spend:50.46(ms)
+Frame 76: index=4,sequence=103,bytesused=104960,dropframe=1
+handle this frame spend:50.29(ms)
+Frame 77: index=5,sequence=104,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 78: index=6,sequence=105,bytesused=103680,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 79: index=7,sequence=107,bytesused=104960,dropframe=1
+handle this frame spend:50.18(ms)
+Frame 80: index=0,sequence=108,bytesused=104960,dropframe=0
+handle this frame spend:50.51(ms)
+Frame 81: index=1,sequence=110,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 82: index=2,sequence=111,bytesused=104960,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 83: index=3,sequence=113,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 84: index=4,sequence=114,bytesused=104960,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 85: index=5,sequence=116,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 86: index=6,sequence=117,bytesused=104960,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 87: index=7,sequence=119,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 88: index=0,sequence=120,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 89: index=1,sequence=122,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 90: index=2,sequence=123,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 91: index=3,sequence=125,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 92: index=4,sequence=126,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 93: index=5,sequence=127,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 94: index=6,sequence=129,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 95: index=7,sequence=130,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 96: index=0,sequence=132,bytesused=104960,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 97: index=1,sequence=133,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 98: index=2,sequence=135,bytesused=104960,dropframe=1
+handle this frame spend:50.45(ms)
+Frame 99: index=3,sequence=136,bytesused=104960,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 100: index=4,sequence=138,bytesused=104960,dropframe=1
+handle this frame spend:50.33(ms)
+Frame 101: index=5,sequence=139,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 102: index=6,sequence=141,bytesused=104960,dropframe=1
+handle this frame spend:50.33(ms)
+Frame 103: index=7,sequence=142,bytesused=103680,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 104: index=0,sequence=144,bytesused=104960,dropframe=1
+handle this frame spend:50.32(ms)
+Frame 105: index=1,sequence=145,bytesused=103680,dropframe=0
+handle this frame spend:50.31(ms)
+Frame 106: index=2,sequence=147,bytesused=103680,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 107: index=3,sequence=148,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 108: index=4,sequence=149,bytesused=103680,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 109: index=5,sequence=151,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 110: index=6,sequence=152,bytesused=104960,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 111: index=7,sequence=154,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 112: index=0,sequence=155,bytesused=103680,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 113: index=1,sequence=157,bytesused=103680,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 114: index=2,sequence=158,bytesused=104960,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 115: index=3,sequence=160,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 116: index=4,sequence=161,bytesused=104960,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 117: index=5,sequence=163,bytesused=103680,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 118: index=6,sequence=164,bytesused=104960,dropframe=0
+handle this frame spend:50.55(ms)
+Frame 119: index=7,sequence=166,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 120: index=0,sequence=167,bytesused=103680,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 121: index=1,sequence=169,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 122: index=2,sequence=170,bytesused=104960,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 123: index=3,sequence=171,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 124: index=4,sequence=173,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 125: index=5,sequence=174,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 126: index=6,sequence=176,bytesused=104960,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 127: index=7,sequence=177,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 128: index=0,sequence=179,bytesused=104960,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 129: index=1,sequence=180,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 130: index=2,sequence=182,bytesused=104960,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 131: index=3,sequence=183,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 132: index=4,sequence=185,bytesused=104960,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 133: index=5,sequence=186,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 134: index=6,sequence=188,bytesused=104960,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 135: index=7,sequence=189,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 136: index=0,sequence=191,bytesused=104960,dropframe=1
+handle this frame spend:50.40(ms)
+Frame 137: index=1,sequence=192,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 138: index=2,sequence=193,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 139: index=3,sequence=195,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 140: index=4,sequence=196,bytesused=104960,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 141: index=5,sequence=198,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 142: index=6,sequence=199,bytesused=104960,dropframe=0
+handle this frame spend:51.46(ms)
+Frame 143: index=7,sequence=201,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 144: index=0,sequence=202,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 145: index=1,sequence=204,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 146: index=2,sequence=205,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 147: index=3,sequence=207,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 148: index=4,sequence=208,bytesused=104960,dropframe=0
+handle this frame spend:51.16(ms)
+Frame 149: index=5,sequence=210,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 150: index=6,sequence=211,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 151: index=7,sequence=213,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 152: index=0,sequence=214,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 153: index=1,sequence=216,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 154: index=2,sequence=217,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 155: index=3,sequence=218,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 156: index=4,sequence=220,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 157: index=5,sequence=221,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 158: index=6,sequence=223,bytesused=104960,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 159: index=7,sequence=224,bytesused=104960,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 160: index=0,sequence=226,bytesused=103680,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 161: index=1,sequence=227,bytesused=103680,dropframe=0
+handle this frame spend:50.49(ms)
+Frame 162: index=2,sequence=229,bytesused=103680,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 163: index=3,sequence=230,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 164: index=4,sequence=232,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 165: index=5,sequence=233,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 166: index=6,sequence=235,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 167: index=7,sequence=236,bytesused=104960,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 168: index=0,sequence=238,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 169: index=1,sequence=239,bytesused=104960,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 170: index=2,sequence=240,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 171: index=3,sequence=242,bytesused=104960,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 172: index=4,sequence=243,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 173: index=5,sequence=245,bytesused=104960,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 174: index=6,sequence=246,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 175: index=7,sequence=248,bytesused=104960,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 176: index=0,sequence=249,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 177: index=1,sequence=251,bytesused=104960,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 178: index=2,sequence=252,bytesused=104960,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 179: index=3,sequence=254,bytesused=104960,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 180: index=4,sequence=255,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 181: index=5,sequence=257,bytesused=104960,dropframe=1
+handle this frame spend:50.27(ms)
+Frame 182: index=6,sequence=258,bytesused=104960,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 183: index=7,sequence=260,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 184: index=0,sequence=261,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 185: index=1,sequence=262,bytesused=104960,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 186: index=2,sequence=264,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 187: index=3,sequence=265,bytesused=104960,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 188: index=4,sequence=267,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 189: index=5,sequence=268,bytesused=104960,dropframe=0
+handle this frame spend:50.28(ms)
+Frame 190: index=6,sequence=270,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 191: index=7,sequence=271,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 192: index=0,sequence=273,bytesused=104960,dropframe=1
+handle this frame spend:50.34(ms)
+Frame 193: index=1,sequence=274,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 194: index=2,sequence=276,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 195: index=3,sequence=277,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 196: index=4,sequence=279,bytesused=104960,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 197: index=5,sequence=280,bytesused=104960,dropframe=0
+handle this frame spend:50.34(ms)
+Frame 198: index=6,sequence=282,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 199: index=7,sequence=283,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 200: index=0,sequence=284,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 201: index=1,sequence=286,bytesused=104960,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 202: index=2,sequence=287,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 203: index=3,sequence=289,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 204: index=4,sequence=290,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 205: index=5,sequence=292,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 206: index=6,sequence=293,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 207: index=7,sequence=295,bytesused=104960,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 208: index=0,sequence=296,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 209: index=1,sequence=298,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 210: index=2,sequence=299,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 211: index=3,sequence=301,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 212: index=4,sequence=302,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 213: index=5,sequence=304,bytesused=104960,dropframe=1
+handle this frame spend:50.29(ms)
+Frame 214: index=6,sequence=305,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 215: index=7,sequence=306,bytesused=104960,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 216: index=0,sequence=308,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 217: index=1,sequence=309,bytesused=104960,dropframe=0
+handle this frame spend:50.29(ms)
+Frame 218: index=2,sequence=311,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 219: index=3,sequence=312,bytesused=104960,dropframe=0
+handle this frame spend:50.29(ms)
+Frame 220: index=4,sequence=314,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 221: index=5,sequence=315,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 222: index=6,sequence=317,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 223: index=7,sequence=318,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 224: index=0,sequence=320,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 225: index=1,sequence=321,bytesused=104960,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 226: index=2,sequence=323,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 227: index=3,sequence=324,bytesused=104960,dropframe=0
+handle this frame spend:50.27(ms)
+Frame 228: index=4,sequence=326,bytesused=103680,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 229: index=5,sequence=327,bytesused=103680,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 230: index=6,sequence=328,bytesused=103680,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 231: index=7,sequence=330,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 232: index=0,sequence=331,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 233: index=1,sequence=333,bytesused=104960,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 234: index=2,sequence=334,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 235: index=3,sequence=336,bytesused=104960,dropframe=1
+handle this frame spend:50.48(ms)
+Frame 236: index=4,sequence=337,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 237: index=5,sequence=339,bytesused=104960,dropframe=1
+handle this frame spend:50.47(ms)
+Frame 238: index=6,sequence=340,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 239: index=7,sequence=342,bytesused=104960,dropframe=1
+handle this frame spend:50.34(ms)
+Frame 240: index=0,sequence=343,bytesused=104960,dropframe=0
+handle this frame spend:50.18(ms)
+Frame 241: index=1,sequence=345,bytesused=104960,dropframe=1
+handle this frame spend:50.38(ms)
+Frame 242: index=2,sequence=346,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 243: index=3,sequence=348,bytesused=104960,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 244: index=4,sequence=349,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 245: index=5,sequence=351,bytesused=106240,dropframe=1
+handle this frame spend:50.28(ms)
+Frame 246: index=6,sequence=352,bytesused=106240,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 247: index=7,sequence=353,bytesused=106240,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 248: index=0,sequence=355,bytesused=106240,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 249: index=1,sequence=356,bytesused=106240,dropframe=0
+handle this frame spend:50.26(ms)
+Frame 250: index=2,sequence=358,bytesused=106240,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 251: index=3,sequence=359,bytesused=106240,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 252: index=4,sequence=361,bytesused=106240,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 253: index=5,sequence=362,bytesused=106240,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 254: index=6,sequence=364,bytesused=106240,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 255: index=7,sequence=365,bytesused=106240,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 256: index=0,sequence=367,bytesused=106240,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 257: index=1,sequence=368,bytesused=106240,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 258: index=2,sequence=370,bytesused=104960,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 259: index=3,sequence=371,bytesused=106240,dropframe=0
+handle this frame spend:52.02(ms)
+Frame 260: index=4,sequence=373,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 261: index=5,sequence=374,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 262: index=6,sequence=375,bytesused=106240,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 263: index=7,sequence=377,bytesused=104960,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 264: index=0,sequence=378,bytesused=104960,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 265: index=1,sequence=380,bytesused=104960,dropframe=1
+handle this frame spend:50.24(ms)
+Frame 266: index=2,sequence=381,bytesused=104960,dropframe=0
+handle this frame spend:50.36(ms)
+Frame 267: index=3,sequence=383,bytesused=104960,dropframe=1
+handle this frame spend:50.19(ms)
+Frame 268: index=4,sequence=384,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 269: index=5,sequence=386,bytesused=103680,dropframe=1
+handle this frame spend:50.32(ms)
+Frame 270: index=6,sequence=387,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 271: index=7,sequence=389,bytesused=104960,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 272: index=0,sequence=390,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 273: index=1,sequence=392,bytesused=104960,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 274: index=2,sequence=393,bytesused=103680,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 275: index=3,sequence=395,bytesused=104960,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 276: index=4,sequence=396,bytesused=103680,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 277: index=5,sequence=398,bytesused=103680,dropframe=1
+handle this frame spend:50.22(ms)
+Frame 278: index=6,sequence=399,bytesused=104960,dropframe=0
+handle this frame spend:50.19(ms)
+Frame 279: index=7,sequence=400,bytesused=104960,dropframe=0
+handle this frame spend:50.25(ms)
+Frame 280: index=0,sequence=402,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 281: index=1,sequence=403,bytesused=104960,dropframe=0
+handle this frame spend:50.24(ms)
+Frame 282: index=2,sequence=405,bytesused=104960,dropframe=1
+handle this frame spend:50.23(ms)
+Frame 283: index=3,sequence=406,bytesused=104960,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 284: index=4,sequence=408,bytesused=103680,dropframe=1
+handle this frame spend:50.25(ms)
+Frame 285: index=5,sequence=409,bytesused=104960,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 286: index=6,sequence=411,bytesused=104960,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 287: index=7,sequence=412,bytesused=104960,dropframe=0
+handle this frame spend:50.37(ms)
+Frame 288: index=0,sequence=414,bytesused=103680,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 289: index=1,sequence=415,bytesused=103680,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 290: index=2,sequence=417,bytesused=103680,dropframe=1
+handle this frame spend:50.20(ms)
+Frame 291: index=3,sequence=418,bytesused=103680,dropframe=0
+handle this frame spend:50.22(ms)
+Frame 292: index=4,sequence=420,bytesused=103680,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 293: index=5,sequence=421,bytesused=102400,dropframe=0
+handle this frame spend:50.23(ms)
+Frame 294: index=6,sequence=422,bytesused=102400,dropframe=0
+handle this frame spend:50.21(ms)
+Frame 295: index=7,sequence=424,bytesused=102400,dropframe=1
+handle this frame spend:50.31(ms)
+Frame 296: index=0,sequence=425,bytesused=102400,dropframe=0
+handle this frame spend:50.38(ms)
+Frame 297: index=1,sequence=427,bytesused=102400,dropframe=1
+handle this frame spend:50.26(ms)
+Frame 298: index=2,sequence=428,bytesused=102400,dropframe=0
+handle this frame spend:50.20(ms)
+Frame 299: index=3,sequence=430,bytesused=102400,dropframe=1
+handle this frame spend:50.21(ms)
+Frame 300: index=4,sequence=431,bytesused=102400,dropframe=0
+handle this frame spend:50.22(ms)
+
+
+
+number of buffer:8,additional block time when handle 1 frame:50(ms)
+Total frame: 301,Time cost:15.10,Fps:19.93,Average bytesused:104313.62,Biggest bytesused:106240,Smallest bytesused:93440,Average bitrate:16.63(Mbps),Total drop frame:131,Average time to handle 1 farme:50.254013(ms)
+Resources released.
+=================================================
+
+
+
+

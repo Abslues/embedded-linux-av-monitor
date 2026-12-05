@@ -1,9 +1,12 @@
+#include <asm-generic/errno-base.h>
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <sys/poll.h>
 #include <unistd.h>
 #include <fcntl.h>
 #include <errno.h>
+#include <time.h>
 #include <sys/ioctl.h>
 #include <sys/mman.h>
 #include <linux/videodev2.h>
@@ -12,7 +15,6 @@
 int main(int argc, char *argv[])
 {
     int fd;
-    FILE *fp;
     int ret = EXIT_FAILURE;
     char pixel[5] = {0};
 
@@ -36,7 +38,7 @@ int main(int argc, char *argv[])
     buf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
     buf.memory = V4L2_MEMORY_MMAP;
 
-    int map_count = -1;
+    int last_mapped = -1;
 
     struct v4l2_buffer qbuf = {0};
     qbuf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
@@ -46,9 +48,20 @@ int main(int argc, char *argv[])
     dqbuf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
     dqbuf.memory = V4L2_MEMORY_MMAP;
 
+    int Frame_count = -1;
+    unsigned long int bytesused_total = 0;
+    unsigned int bytesused_biggest = 0;
+    unsigned int bytesused_smallest = 921600;
+    double average_bytesused = 0;
+    double biterate = 0;
+    double total_time = 0;
+
+    struct timespec start;
+    struct timespec end;
+
+
     enum v4l2_buf_type type;
     type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
-
 
     struct video_buffer {
     void *start;
@@ -56,9 +69,14 @@ int main(int argc, char *argv[])
     };
     struct video_buffer *video_buffers;
 
+    struct pollfd pfd = {0};
+    int poll_ret = 0;
+
+#ifdef STORAGE_SINGLE_JPEG
+    FILE *fp;
     ssize_t written = 0;
     ssize_t n = 0;
-
+#endif
     // 检查命令行参数
     if(argc != 2)
     {
@@ -67,16 +85,16 @@ int main(int argc, char *argv[])
     }
 
     // 打开视频设备
-    fd = open(argv[1],O_RDWR);
+    fd = open(argv[1],O_RDWR | O_NONBLOCK);
     if(fd < 0)
     {
-        perror("failed to open device");
+        perror("open");
         goto exit;
     }
     // 调用VIDIOC_QUERYCAP查询设备能力
     if(ioctl(fd,VIDIOC_QUERYCAP,&cap) < 0)
     {
-        perror("failed to query capability");
+        perror("query capability");
         goto out_close;
         
     }
@@ -100,7 +118,7 @@ int main(int argc, char *argv[])
     //调用VIDIOC_G_FMT查询视频格式
     if(xioctl(fd, VIDIOC_G_FMT, &fmt) < 0)
     {
-       perror("failed to get format");
+       perror("get format");
        goto out_close; 
     }
     getfourcc(fmt.fmt.pix.pixelformat, pixel);
@@ -109,7 +127,7 @@ int main(int argc, char *argv[])
     //调用VIDIOC_G_PARM查询视频帧率
     if(xioctl(fd, VIDIOC_G_PARM, &parm) < 0)
     {
-       perror("failed to get parameter");
+       perror("get parameter");
        goto out_close; 
     }
     fps = ((parm.parm.capture.timeperframe.denominator > 0) && (parm.parm.capture.timeperframe.numerator > 0)) ? (double)parm.parm.capture.timeperframe.denominator/parm.parm.capture.timeperframe.numerator  : -1;
@@ -127,7 +145,7 @@ int main(int argc, char *argv[])
 
     if(xioctl(fd, VIDIOC_S_FMT, &fmt) < 0)
     {
-       perror("failed to set format");
+       perror("set format");
        goto out_close; 
     }
     getfourcc(fmt.fmt.pix.pixelformat, pixel);
@@ -142,7 +160,7 @@ int main(int argc, char *argv[])
 
         if(xioctl(fd, VIDIOC_S_PARM, &parm) < 0)
         {
-            perror("failed to set parameter");
+            perror("set parameter");
             goto out_close;
         }
         fps = ((parm.parm.capture.timeperframe.denominator > 0) && (parm.parm.capture.timeperframe.numerator > 0)) ? (double)parm.parm.capture.timeperframe.denominator/parm.parm.capture.timeperframe.numerator  : -1;
@@ -156,7 +174,7 @@ int main(int argc, char *argv[])
      //调用VIDIOC_REQBUFS申请四个缓冲区
     if(xioctl(fd,VIDIOC_REQBUFS,&req) < 0 || req.count ==0)
     {
-        perror("failed to request buffer");
+        perror("request buffer");
         goto out_close; 
     }
     printf("Requested buffers: 4\n");
@@ -166,7 +184,7 @@ int main(int argc, char *argv[])
     video_buffers = calloc(req.count, sizeof(*video_buffers));
     if (video_buffers == NULL)
     {
-        perror("failed to calloc");
+        perror("calloc");
         goto out_freealloc;
     }
 
@@ -175,16 +193,16 @@ int main(int argc, char *argv[])
     {
         if(xioctl(fd,VIDIOC_QUERYBUF,&buf) < 0)
         {
-            perror("failed to query buffer");
+            perror("query buffer");
             goto out_unmap; 
         }
         void *start = mmap(NULL,buf.length,PROT_READ | PROT_WRITE,MAP_SHARED,fd,buf.m.offset);
         if (start == MAP_FAILED)
         {
-            perror("failed to mmap");
+            perror("mmap");
             goto out_unmap;
         }
-        map_count++;
+        last_mapped++;
         video_buffers[buf.index].start = start;
         video_buffers[buf.index].length = buf.length;
         printf("\n\nBuffer[%u]:\n    Length:%u\n    Offset:%u\n    Address%p\n",buf.index,buf.length,buf.m.offset,video_buffers[buf.index].start);        
@@ -202,77 +220,152 @@ int main(int argc, char *argv[])
     {
         if(xioctl(fd,VIDIOC_QBUF,&qbuf) < 0)
         {
-            perror("failed to queue buffer");
+            perror("queue buffer");
             goto out_unmap;               
         }
         printf("queue buffer%u\n",qbuf.index);
     }
 
+    pfd.fd = fd;
+    pfd.events = POLLIN;
+
     if(xioctl(fd,VIDIOC_STREAMON,&type) < 0)
     {
-        perror("failed to streamon");
+        perror("streamon");
         goto out_unmap;               
     }
     printf("start stream...\n");
 
-    sleep(5);
-    printf("wait for 5 seconds...\n");
-
-    if(xioctl(fd,VIDIOC_DQBUF,&dqbuf) < 0)
+    while(Frame_count <= 300)
     {
-        perror("failed to dequeue buffer");
-        goto out_unmap;               
-    }
-    printf("dequeue buffer\n");
+        poll_ret = poll(&pfd,1,5000);
+        if (poll_ret < 0)
+        {
+            perror("poll");
+            goto out_streamoff;
+        }
 
-    if(dqbuf.flags & V4L2_BUF_FLAG_ERROR)
-    {
-        perror("dequeue buffer was wrong");
-        goto out_unmap; 
-    }
-    printf("Dequeue buffer's:\nIndex:%u\nBytesused:%u\nSequence:%u\nTimestamp:%ld\n",dqbuf.index,dqbuf.bytesused,dqbuf.sequence,dqbuf.timestamp.tv_sec);
+        if (poll_ret == 0)
+        {
+            fprintf(stderr, "Capture timeout\n");
+            goto out_streamoff;
+        }
 
+        if (pfd.revents & (POLLERR | POLLHUP | POLLNVAL))
+        {
+            fprintf(stderr, "Camera poll error: 0x%x\n",(unsigned int)pfd.revents);
+            goto out_streamoff;
+        }
+
+        if (!(pfd.revents & POLLIN))
+        {
+            fprintf(stderr, "No readable event\n");
+            goto out_streamoff;
+        }
+        while(xioctl(fd,VIDIOC_DQBUF,&dqbuf) == 0)
+        {
+            if(dqbuf.flags & V4L2_BUF_FLAG_ERROR)
+            {
+                fprintf(stderr,"dequeue buffer was wrong");
+                goto out_streamoff; 
+            }
+            Frame_count++;
+            if(Frame_count == 0)
+            {
+                clock_gettime(CLOCK_MONOTONIC, &start);
+            }
+            if(Frame_count == 300)
+            {
+                clock_gettime(CLOCK_MONOTONIC, &end);
+            }
+            bytesused_biggest = dqbuf.bytesused > bytesused_biggest ? dqbuf.bytesused : bytesused_biggest;
+            bytesused_smallest = dqbuf.bytesused < bytesused_smallest ? dqbuf.bytesused : bytesused_biggest;
+            bytesused_total += dqbuf.bytesused; 
+            printf("Frame %d: index=%u,bytesused=%u\n",Frame_count,dqbuf.index,dqbuf.bytesused);
+        
+            if(xioctl(fd,VIDIOC_QBUF,&dqbuf) < 0)
+            {
+                perror("queue buffer");
+                goto out_streamoff;               
+            }
+        }
+        if(errno != EAGAIN)
+        {
+            perror("dqbuf");
+            goto out_streamoff;
+
+        }
+    }
+    total_time = (double)(end.tv_sec - start.tv_sec) + (end.tv_nsec - start.tv_nsec)/ 1000000000.0;
+    fps = (Frame_count+1)/total_time;
+    average_bytesused = (double)bytesused_total/(Frame_count+1);
+    biterate = (double)(bytesused_total*8)/1000000/total_time;
+    printf("Total frame: %d,Time cost:%.2f,Fps:%.2f,Average bytesused:%.2f,Biggest bytesused:%u,Smallest bytesused:%u,Average bitrate:%.2f(Mbps)\n",Frame_count+1,total_time,fps,average_bytesused,bytesused_biggest,bytesused_smallest,biterate);
+
+
+#ifdef STORAGE_SINGLE_JPEG
     fp = fopen("/root/frame.jpg","wb");
     if (!fp)
 	{
-        perror("failed to fopen");
-        goto out_fclose;
+        perror("fopen");
+        goto out_streamoff;
     }
 
     while((size_t)written < dqbuf.bytesused)
     {
-        n = fwrite(video_buffers[dqbuf.index].start,1,dqbuf.bytesused-written,fp);
+        n = fwrite((unsigned char*)video_buffers[dqbuf.index].start+written,1,dqbuf.bytesused-written,fp);
         if(n == 0)
         {
-            perror("failed to fwrite");
+            perror("fwrite");
             goto out_fclose;
         }
         written += n;
     }
+#endif
 
-    if(xioctl(fd, VIDIOC_STREAMOFF, &type) < 0)
-    {
-        perror("failed to streamoff");
-        goto out_close; 
-    }
+
 
     //最后统一释放资源并退出
     ret = EXIT_SUCCESS;
+#ifdef STORAGE_SINGLE_JPEG    
 out_fclose:
-    fclose(fp);
-out_unmap:
-    while(map_count >= 0)
+    if(fclose(fp) == EOF)
     {
-        munmap(video_buffers[map_count].start,video_buffers[map_count].length);    
-        map_count--;
+        perror("fclose");
+        ret = EXIT_FAILURE;
+    }
+#endif
+out_streamoff:
+    if(xioctl(fd, VIDIOC_STREAMOFF, &type) < 0)
+    {
+        perror("streamoff");
+        ret = EXIT_FAILURE;
+    }
+out_unmap:
+    while(last_mapped >= 0)
+    {
+        if(munmap(video_buffers[last_mapped].start,video_buffers[last_mapped].length) < 0) 
+        {
+            perror("munmap");
+            ret = EXIT_FAILURE;
+        }   
+        last_mapped--;
     }
 out_freealloc:
     free(video_buffers);
-out_freebuf:
+
     req.count = 0;
-    ioctl(fd, VIDIOC_REQBUFS, &req);    
+    if(xioctl(fd,VIDIOC_QUERYBUF,&req) < 0)
+    {
+        perror("query buffer release");
+        ret = EXIT_FAILURE;    
+    } 
 out_close:
-    close(fd);
+    if(close(fd) < 0)
+    {
+        perror("close");
+        ret = EXIT_FAILURE;    
+    }
 exit: 
     printf("Resources released.\n");
     return ret;

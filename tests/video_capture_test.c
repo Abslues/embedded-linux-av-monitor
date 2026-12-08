@@ -26,6 +26,7 @@ int main(int argc,char *argv[])
     };
 
     struct video_device dev = {0};
+    dev.fd = -1;
 
     struct v4l2_buffer dqbuf = {0};
     dqbuf.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
@@ -60,7 +61,10 @@ int main(int argc,char *argv[])
 
     while(frame_count < 300)
     {
-        video_get_frame(&dev, &dqbuf, 5000);
+        if (video_get_frame(&dev, &dqbuf, 5000)!= EXIT_SUCCESS)
+        {
+            goto out_exit;
+        }
         
         frame_count++;
         if(frame_count == 0)
@@ -68,7 +72,10 @@ int main(int argc,char *argv[])
             clock_gettime(CLOCK_MONOTONIC, &start);
         }
         printf("Frame %d: index=%u,sequence=%u,bytesused=%u\n",frame_count,dqbuf.index,dqbuf.sequence,dqbuf.bytesused);
-        video_put_frame(&dev, &dqbuf);
+        if (video_put_frame(&dev, &dqbuf)!= EXIT_SUCCESS)
+        {
+            goto out_exit;
+        }
         
 
     }

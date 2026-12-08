@@ -3,6 +3,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdint.h>
+#include <string.h>
 #include <sys/poll.h>
 #include <unistd.h>
 #include <fcntl.h>
@@ -17,7 +18,7 @@
 
 int video_init(struct video_device *dev,const char *device_name,const struct video_config *config)
 {   
-    if(dev->streaming & INIT_SUCCESS)
+    if(dev->state & INIT_SUCCESS)
     {
         goto init_success;
     }
@@ -130,7 +131,7 @@ int video_init(struct video_device *dev,const char *device_name,const struct vid
     dev->mapped_count = mmap_count;
 
 init_success:
-    dev->streaming |= INIT_SUCCESS;
+    dev->state |= INIT_SUCCESS;
     return EXIT_SUCCESS;
 
 init_fail_unmap:
@@ -150,12 +151,15 @@ init_fail_release_buf:
 init_fail_close:
     close(fd);
 init_fail_exit:
+    memset(dev,0,sizeof(*dev));
+    dev->fd = -1;
+    dev->buffers = NULL;
     return EXIT_FAILURE;    
 }
 
 int video_start_stream(struct video_device *dev)
 {
-    if(dev->streaming & STREAM_SUCCESS)
+    if(dev->state & STREAM_SUCCESS)
     {
         goto stream_success;
     }
@@ -179,7 +183,7 @@ int video_start_stream(struct video_device *dev)
         goto stream_fail;     
     }
 stream_success:
-    dev->streaming |= STREAM_SUCCESS;
+    dev->state |= STREAM_SUCCESS;
     return EXIT_SUCCESS;
 stream_fail:
     return EXIT_FAILURE;
@@ -219,6 +223,7 @@ int video_get_frame(struct video_device *dev, struct v4l2_buffer *dqbuf,int time
     if(xioctl(dev->fd,VIDIOC_DQBUF,dqbuf) < 0)
     {
         perror("dqbuf");
+        goto get_frame_fail;
     }
     if(dqbuf->flags & V4L2_BUF_FLAG_ERROR)
     {
@@ -243,7 +248,7 @@ int video_put_frame(struct video_device *dev, struct v4l2_buffer *dqbuf)
 
 int video_stop_stream(struct video_device *dev)
 {
-    if(!(dev->streaming & STREAM_SUCCESS))
+    if(!(dev->state & STREAM_SUCCESS))
     {
         goto stream_off_fail; 
     }
@@ -253,15 +258,15 @@ int video_stop_stream(struct video_device *dev)
         perror("stream off");
         goto stream_off_fail; 
     }
-    dev->streaming &= ~STREAM_SUCCESS;
+    dev->state &= ~STREAM_SUCCESS;
     return EXIT_SUCCESS;
 stream_off_fail:
     return EXIT_FAILURE;    
 }
 
 int video_deinit(struct video_device *dev)
-{
-    if(!(dev->streaming & INIT_SUCCESS))
+{   
+    if(!(dev->state & INIT_SUCCESS))
     {
         goto deinit_fail;
     }
@@ -269,6 +274,15 @@ int video_deinit(struct video_device *dev)
     req.count = 0;
     req.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
     req.memory = V4L2_MEMORY_MMAP;
+    enum v4l2_buf_type type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
+
+    if(dev->state & STREAM_SUCCESS)
+    {
+        if(xioctl(dev->fd,VIDIOC_STREAMOFF,&type) < 0)
+        {
+            perror("stream off");
+        }     
+    }    
 
     while(dev->buffer_count > 0)
     {   
@@ -282,7 +296,11 @@ int video_deinit(struct video_device *dev)
     }
     close(dev->fd);    
 deinit_success:
-    dev->streaming &= ~INIT_SUCCESS;
+    dev->state &= ~INIT_SUCCESS;
+    dev->state &= ~STREAM_SUCCESS;
+    memset(dev,0,sizeof(*dev));
+    dev->fd = -1;
+    dev->buffers = NULL;
     return EXIT_SUCCESS;
 deinit_fail:
     return EXIT_FAILURE;

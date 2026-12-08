@@ -11,7 +11,11 @@ target_include_directories(video_common PUBLIC
 )
 
 target_compile_options(video_common PRIVATE
-    -Wall -Wextra -O2
+    -Wall
+    -Wextra
+    -O2
+    -Wformat=2
+    -Werror=format
 )
 
 add_executable(video_query
@@ -44,4 +48,41 @@ target_compile_options(video_capture PRIVATE
     -O2
     -Wformat=2
     -Werror=format
+)
+add_library(video_capture_lib STATIC
+    src/video_capture_func.c
+)
+
+target_include_directories(video_capture_lib PUBLIC
+    include
+)
+
+target_link_libraries(video_capture_lib PRIVATE
+    video_common
+)
+
+target_compile_options(video_capture_lib PRIVATE
+    -Wall 
+    -Wextra 
+    -O2
+    -Wformat=2
+    -Werror=format
+)
+
+add_executable(video_capture_test
+    tests/video_capture_test.c
+)
+
+target_link_libraries(video_capture_test PRIVATE
+    video_capture_lib
+)
+
+find_package(Threads REQUIRED)
+
+add_executable(thread_test
+    tests/thread_test.c
+)
+
+target_link_libraries(thread_test PRIVATE
+    Threads::Threads
 )

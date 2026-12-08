@@ -32,7 +32,7 @@ struct video_device {
 
     struct video_buffer *buffers;
 
-    int streaming;
+    int state;
 };
 
 int video_init(struct video_device *dev,const char *device_name,const struct video_config *config);

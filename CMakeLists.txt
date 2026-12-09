@@ -77,7 +77,31 @@ target_link_libraries(video_capture_test PRIVATE
     video_capture_lib
 )
 
+target_compile_options(video_capture_test PRIVATE
+    -Wall 
+    -Wextra 
+    -O2
+    -Wformat=2
+    -Werror=format
+)
+
 find_package(Threads REQUIRED)
+
+add_executable(mutex_test
+    tests/mutex_test.c
+)
+
+target_link_libraries(mutex_test PRIVATE
+    Threads::Threads
+)
+
+target_compile_options(mutex_test PRIVATE
+    -Wall 
+    -Wextra 
+    -O2
+    -Wformat=2
+    -Werror=format
+)
 
 add_executable(thread_test
     tests/thread_test.c
@@ -86,3 +110,33 @@ add_executable(thread_test
 target_link_libraries(thread_test PRIVATE
     Threads::Threads
 )
+
+target_compile_options(thread_test PRIVATE
+    -Wall 
+    -Wextra 
+    -O2
+    -Wformat=2
+    -Werror=format
+)
+
+add_executable(frame_queue_test
+    tests/frame_queue_test.c
+    src/frame_queue.c
+)
+
+target_include_directories(frame_queue_test PRIVATE
+    include
+)
+
+target_link_libraries(frame_queue_test PRIVATE
+    Threads::Threads
+)
+
+target_compile_options(frame_queue_test PRIVATE
+    -Wall
+    -Wextra
+    -O2
+    -Wformat=2
+    -Werror=format
+)
+

@@ -26,7 +26,7 @@ struct video_device {
     unsigned int pixelformat;
 
     double fps;
-
+    unsigned int buffer_longest_length;
     unsigned int buffer_count;
     unsigned int mapped_count;
 

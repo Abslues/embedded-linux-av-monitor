@@ -119,20 +119,22 @@ target_compile_options(thread_test PRIVATE
     -Werror=format
 )
 
-add_executable(frame_queue_test
-    tests/frame_queue_test.c
+add_executable(video_pipeline_test
+    tests/video_pipeline_test.c
     src/frame_queue.c
 )
 
-target_include_directories(frame_queue_test PRIVATE
+target_include_directories(video_pipeline_test PRIVATE
     include
 )
 
-target_link_libraries(frame_queue_test PRIVATE
+target_link_libraries(video_pipeline_test PRIVATE
     Threads::Threads
+    video_capture_lib
+    video_common 
 )
 
-target_compile_options(frame_queue_test PRIVATE
+target_compile_options(video_pipeline_test PRIVATE
     -Wall
     -Wextra
     -O2

@@ -118,6 +118,7 @@ int video_init(struct video_device *dev,const char *device_name,const struct vid
             perror("query buffer");
             goto init_fail_unmap; 
         }
+        dev->buffer_longest_length = buf.length > dev->buffer_longest_length ? buf.length : dev->buffer_longest_length; 
         void *start = mmap(NULL,buf.length,PROT_READ | PROT_WRITE,MAP_SHARED,fd,buf.m.offset);
         if(start == MAP_FAILED)
         {

@@ -63,7 +63,7 @@ int main(int argc,char *argv[])
     {
         if (video_get_frame(&dev, &dqbuf, 5000)!= EXIT_SUCCESS)
         {
-            goto out_exit;
+            goto out_deinit;
         }
         
         frame_count++;
@@ -74,7 +74,7 @@ int main(int argc,char *argv[])
         printf("Frame %d: index=%u,sequence=%u,bytesused=%u\n",frame_count,dqbuf.index,dqbuf.sequence,dqbuf.bytesused);
         if (video_put_frame(&dev, &dqbuf)!= EXIT_SUCCESS)
         {
-            goto out_exit;
+            goto out_deinit;
         }
         
 

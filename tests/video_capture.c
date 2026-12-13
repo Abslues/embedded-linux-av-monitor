@@ -283,6 +283,7 @@ int main(int argc, char *argv[])
                 fprintf(stderr,"dequeue buffer was wrong");
                 goto out_streamoff; 
             }
+            
             clock_gettime(CLOCK_MONOTONIC, &cost_time1);
             Frame_count++;
             switch(Frame_count){

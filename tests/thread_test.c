@@ -20,13 +20,13 @@ int main()
     pthread_t tid;
     int ret;
     ret = pthread_create(&tid, NULL, Thread1,"Thread1");
-    if(ret < 0)
+    if(ret != 0)
     {
         fprintf(stderr,"pthread creat:%s",strerror(ret));
         return 1;
     }
     ret = pthread_create(&tid, NULL, Thread1,"Thread2");
-    if(ret < 0)
+    if(ret != 0)
     {
         fprintf(stderr,"pthread creat:%s",strerror(ret));
         return 1;
@@ -41,8 +41,7 @@ int main()
     ret = pthread_join(tid,NULL);        
     if (ret != 0)
     {
-        fprintf(stderr, "pthread_join: %s\n",
-                strerror(ret));
+        fprintf(stderr, "pthread_join: %s\n",strerror(ret));
         return 1;
     }
 */ 

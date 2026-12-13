@@ -54,8 +54,7 @@ int frame_queue_push(struct frame_queue *queue,const void *data,struct v4l2_buff
    
 
     memcpy(queue->buffer_manager[queue->tail].buffer,data,dqbuf->bytesused);
-    
-    
+        
     queue->buffer_manager[queue->tail].bytesused = dqbuf->bytesused;
     
     queue->buffer_manager[queue->tail].sequence = dqbuf->sequence;
@@ -84,23 +83,10 @@ int frame_queue_pop(struct frame_queue *queue,buffer_manager *work_frame_manager
     {
         pthread_cond_wait(&(queue->not_empty),&(queue->mutex));
     }
-    if(queue->closed == 1)
+    if(queue->closed == 1 && queue->count == 0)
     {   
-        if(queue->count > 0)      
-        {   
-            work_frame_manager->buffer = queue->buffer_manager[queue->head].buffer;
-            work_frame_manager->bytesused = queue->buffer_manager[queue->head].bytesused;
-            queue->head = (queue->head+1)%queue->capacity;
-            queue->count--;
-            pthread_mutex_unlock(&(queue->mutex));                   
-            return 1;
-        }
-        if(queue->count == 0)
-        {
-            fprintf(stderr, "queue has been closed and no frame left\n");
-            pthread_mutex_unlock(&(queue->mutex));
-            return -1;     
-        }    
+        pthread_mutex_unlock(&(queue->mutex));
+        return -1;                
     }
     work_frame_manager->bytesused = queue->buffer_manager[queue->head].bytesused;
     work_frame_manager->sequence = queue->buffer_manager[queue->head].sequence;

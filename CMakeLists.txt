@@ -142,3 +142,14 @@ target_compile_options(video_pipeline_test PRIVATE
     -Werror=format
 )
 
+add_executable(tcp_server_test
+    tests/tcp_server_test.c
+)
+
+target_compile_options(video_pipeline_test PRIVATE
+    -Wall
+    -Wextra
+    -O2
+    -Wformat=2
+    -Werror=format
+)

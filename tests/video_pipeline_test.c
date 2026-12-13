@@ -3,9 +3,42 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <string.h>
+#include <errno.h>
 #include <linux/videodev2.h>
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <arpa/inet.h>
+#include <sys/stat.h>
+#include <sys/socket.h>
+#include <netinet/in.h>
 #include "frame_queue.h"
 #include "video_capture.h"
+
+int listen_fd;
+int client_fd;
+
+
+int send_all(int fd, const void *buf, size_t size, int flags)
+{   
+    const unsigned char *p = buf;
+    size_t sendn = 0;
+    ssize_t n = 0;
+    while(sendn < size)
+    {   
+        n = send(fd, p + sendn, size - sendn, flags | MSG_NOSIGNAL);
+        if(n < 0)
+        {
+            return -1;
+        }
+         if (n == 0)
+        {
+            errno = EIO;
+            return 1;
+        }
+        sendn += n;
+    }
+    return 0;    
+}
 
 struct video_device dev = {
     .fd = -1,
@@ -55,8 +88,11 @@ void *consumer(void *arg)
 {           
     int ret = 0;
     int consume_frame = 0;
-    buffer_manager work_frame_manager;
-    work_frame_manager.buffer = calloc(1,dev.buffer_longest_length);
+    buffer_manager work_frame_manager = {0};
+    work_frame_manager.length = dev.buffer_longest_length;
+    ssize_t net_bytesused;
+    
+    work_frame_manager.buffer = calloc(1,work_frame_manager.length);
 
     struct frame_queue* queue = arg;
     clock_gettime(CLOCK_MONOTONIC, &cstart);
@@ -68,8 +104,18 @@ void *consumer(void *arg)
             break;
         }
         consume_frame++;
+        net_bytesused = htonl(work_frame_manager.bytesused);
+        if(send_all(client_fd,&net_bytesused,sizeof(net_bytesused),0) < 0)
+        {
+            perror("send");
+            return (void*)-1;
+        }
+        if(send_all(client_fd,work_frame_manager.buffer,work_frame_manager.bytesused,0) < 0)
+        {
+            perror("send");
+            return (void*)-1;
+        }    
         
-        usleep(50000);
     }
     clock_gettime(CLOCK_MONOTONIC, &cend);
     FILE* fp;
@@ -94,10 +140,14 @@ void *consumer(void *arg)
         written += n;
         printf("total size:%u,this time written:%d,total writen:%d\n",work_frame_manager.bytesused,n,written);
     }
+    free(work_frame_manager.buffer);
+    fclose(fp);
 
     printf("consumed frame:%d\n",consume_frame);
     return NULL;
 }
+
+
 
 int main(int argc,char *argv[])
 {
@@ -131,6 +181,50 @@ int main(int argc,char *argv[])
     pthread_t tid1;
     pthread_t tid2;
     int ret;
+
+    
+
+    struct sockaddr_in addr = {0};
+
+    listen_fd = socket(AF_INET, SOCK_STREAM, 0);
+
+    if (listen_fd < 0)
+    {
+        perror("socket");
+        return 1;
+    }
+
+    addr.sin_family = AF_INET;
+    addr.sin_port = htons(8080);
+    addr.sin_addr.s_addr = htonl(INADDR_ANY);
+
+    if (bind(listen_fd,(struct sockaddr *)&addr,sizeof(addr)) < 0)
+    {
+        perror("bind");
+        close(listen_fd);
+        return 1;
+    }
+
+    if (listen(listen_fd, 5) < 0)
+    {
+        perror("listen");
+        close(listen_fd);
+        return 1;
+    }
+
+    printf("Waiting for client...\n");
+
+    client_fd = accept(listen_fd, NULL, NULL);
+
+    if (client_fd < 0)
+    {
+        perror("accept");
+        close(listen_fd);
+        return 1;
+    }
+
+    printf("Client connected\n");
+
 
     ret = pthread_create(&tid1,NULL,producer,&queue);
     if(ret != 0)

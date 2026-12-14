@@ -131,7 +131,8 @@ target_include_directories(video_pipeline_test PRIVATE
 target_link_libraries(video_pipeline_test PRIVATE
     Threads::Threads
     video_capture_lib
-    video_common 
+    video_common
+    network_common 
 )
 
 target_compile_options(video_pipeline_test PRIVATE
@@ -146,7 +147,35 @@ add_executable(tcp_server_test
     tests/tcp_server_test.c
 )
 
-target_compile_options(video_pipeline_test PRIVATE
+target_compile_options(tcp_server_test PRIVATE
+    -Wall
+    -Wextra
+    -O2
+    -Wformat=2
+    -Werror=format
+)
+
+add_executable(http_server_test
+    tests/http_server_test.c
+)
+
+target_compile_options(http_server_test PRIVATE
+    -Wall
+    -Wextra
+    -O2
+    -Wformat=2
+    -Werror=format
+)
+
+add_library(network_common STATIC
+    src/network.c
+)
+
+target_include_directories(network_common PUBLIC
+    include
+)
+
+target_compile_options(network_common PRIVATE
     -Wall
     -Wextra
     -O2

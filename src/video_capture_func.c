@@ -228,7 +228,7 @@ int video_get_frame(struct video_device *dev, struct v4l2_buffer *dqbuf,int time
     }
     if(dqbuf->flags & V4L2_BUF_FLAG_ERROR)
     {
-        fprintf(stderr,"dequeue buffer was wrong");
+        fprintf(stderr,"dequeue buffer was wrong\n");
         goto get_frame_fail; 
     }
 get_frame_success:

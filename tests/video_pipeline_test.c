@@ -11,12 +11,15 @@
 #include <sys/stat.h>
 #include <sys/socket.h>
 #include <netinet/in.h>
+#include <video_query.h>
 #include "frame_queue.h"
 #include "video_capture.h"
 #include "network.h"
 
 int listen_fd;
 int client_fd;
+int server_running = 1;
+int consumer_running = 0;
 
 struct video_device dev = {
     .fd = -1,
@@ -40,25 +43,48 @@ void *producer(void *arg)
     int lost_total_sequence = 0;   
     int capture_frame = 0;   
     struct frame_queue* queue = arg;
+    size_t broken_freame = 0;
       
-    video_start_stream(&dev);
+    if(video_start_stream(&dev) != EXIT_SUCCESS)
+    {
+        server_running = 0;
+        frame_queue_close(queue);
+        return (void*)-1; 
+    }
     printf("start stream\n");
-    while(capture_frame < 300)
+    while(1)
     {    
-        video_get_frame(&dev,&dqbuf,5000);
+        if(video_get_frame(&dev,&dqbuf,5000) != EXIT_SUCCESS)
+        {
+            break;
+        }
+        if(dqbuf.flags & V4L2_BUF_FLAG_ERROR)
+        {   
+            broken_freame++;
+            continue;
+        }
         
         lost_total_sequence += dqbuf.sequence-last_sequence-1;
         last_sequence = dqbuf.sequence;
         frame_queue_push(queue,dev.buffers[dqbuf.index].start,&dqbuf);
         
-        video_put_frame(&dev,&dqbuf);
+        if(video_put_frame(&dev,&dqbuf) != EXIT_SUCCESS)
+        {
+            break;
+        }
               
         capture_frame++;
+        //printf("frame:%d\n",capture_frame);
     }
-    video_stop_stream(&dev);
+    if(video_stop_stream(&dev) != EXIT_SUCCESS)
+    {
+        server_running = 0;
+        frame_queue_close(queue);
+        return (void*)-1; 
+    }
     
     frame_queue_close(queue);
-    printf("capture frame:%d,ropped frame:%d,lost frame:%d\n",capture_frame,queue->dropped,lost_total_sequence);
+    printf("capture frame:%d,ropped frame:%d,lost frame:%d,broken frame:%u\n",capture_frame,queue->dropped,lost_total_sequence,broken_freame);
     return NULL;
 }
 
@@ -66,16 +92,21 @@ void *consumer(void *arg)
 {           
     int ret = 0;
     int consume_frame = 0;
+    int transfer_fd = client_fd;
     buffer_manager work_frame_manager = {0};
     work_frame_manager.length = dev.buffer_longest_length;
-    ssize_t net_bytesused;
+    //ssize_t net_bytesused;
     const char end[] = "--frame--\r\n";
     
     work_frame_manager.buffer = calloc(1,work_frame_manager.length);
 
     struct frame_queue* queue = arg;
+
+    pthread_mutex_lock(&(queue->mutex));
+    consumer_running = 1;
+    pthread_mutex_unlock(&(queue->mutex));
     
-    while(ret >= 0)
+    while(ret >= 0 || consumer_running == 1)
     {
         ret = frame_queue_pop(queue,&work_frame_manager);
         if(ret < 0)
@@ -96,8 +127,7 @@ void *consumer(void *arg)
             return (void*)-1;
         }
         */
-        http_send_frame(client_fd, work_frame_manager.buffer, work_frame_manager.bytesused);    
-        
+        ret = http_send_frame(transfer_fd, work_frame_manager.buffer, work_frame_manager.bytesused);   
     }
 /*    
     FILE* fp;
@@ -126,8 +156,9 @@ void *consumer(void *arg)
 
     fclose(fp);
 */  
-    send_all(client_fd, end, sizeof(end) - 1, 0);
+    send_all(transfer_fd, end, sizeof(end) - 1, 0);
     free(work_frame_manager.buffer);
+    close(transfer_fd);
 
     printf("consumed frame:%d\n",consume_frame);
     return NULL;
@@ -155,6 +186,8 @@ int main(int argc,char *argv[])
         return -1;
     }
 
+    video_init(&dev, argv[1], &config);
+    frame_queue_init(&queue,dev.buffer_count,dev.buffer_longest_length); 
     getfourcc(dev.pixelformat, pixel);
     printf("Pixelformat:%s\nResoulution:%ux%u\nFps:%.2f\nBuffercount:%u\n",pixel,dev.width,dev.height,dev.fps,dev.buffer_count);
 
@@ -167,11 +200,17 @@ int main(int argc,char *argv[])
     struct sockaddr_in addr = {0};
 
     listen_fd = socket(AF_INET, SOCK_STREAM, 0);
-
     if (listen_fd < 0)
     {
         perror("socket");
         return 1;
+    }
+    int reuse = 1;
+    if (setsockopt(listen_fd, SOL_SOCKET, SO_REUSEADDR, &reuse, sizeof(reuse)) < 0) 
+    {
+        perror("setsockopt(SO_REUSEADDR) failed");
+        close(listen_fd);
+        return -1;
     }
 
     addr.sin_family = AF_INET;
@@ -194,6 +233,7 @@ int main(int argc,char *argv[])
 
     printf("Waiting for client...\n");
 
+/*
     char header[] = 
     "HTTP/1.1 200 OK\r\n"
     "Content-Type: multipart/x-mixed-replace;"
@@ -201,32 +241,75 @@ int main(int argc,char *argv[])
     "Cache-Control: no-cache\r\n"
     "Connection: close\r\n"
     "\r\n";
-    
+*/
+    char request[1024];
+    uint64_t connect_time = 0;
 
 
-    while(1)
+/*
+主线程负责处理网络连接，解析http请求头。如果不是期望的请求，或连接失败或连接关闭，则重试。
+如果http请求URI为/，则等待请求为/stream，只有请求为/stream时，才算网络连接成功，并开始MJPEG视频流传输
+只有第一次网络连接成功时，开启生产者线程，在程序退出时关闭消费者线程
+每次网络连接开始时，开启消费者线程传输MJEPG视频流，连接结束时关闭
+*/
 
+    while(server_running)
     {   
-        video_init(&dev, argv[1], &config);
-        frame_queue_init(&queue,dev.buffer_count,dev.buffer_longest_length);
+        
         client_fd = accept(listen_fd, NULL, NULL);
 
         if (client_fd < 0)
         {
-            perror("accept");
-            close(listen_fd);
-            return 1;
+            continue;
         }
 
         printf("Client connected\n");
 
-        send_all(client_fd, header, sizeof(header) - 1, 0);
-
-        ret = pthread_create(&tid1,NULL,producer,&queue);
-        if(ret != 0)
+        if(http_recv_request(client_fd,request,sizeof(request)) != 0)
+        {   
+            printf("%s\n",request);   
+            printf("someting error\n");
+            close(client_fd);
+            continue;
+        }
+        //printf("%s\n",request);
+        ret = http_parse_request(client_fd,request);
+        if(ret < 0)
         {
-            fprintf(stderr,"pthread creat:%s",strerror(ret));
-            return 1;
+            close(client_fd);
+            continue;
+        }
+        if(ret == 0)
+        {
+            close(client_fd);
+            continue;        
+        }
+        printf("start streaming\n");
+        connect_time++;
+
+
+
+        if(connect_time == 1)
+        {
+            ret = pthread_create(&tid1,NULL,producer,&queue);
+            if(ret != 0)
+            {
+                fprintf(stderr,"pthread creat:%s",strerror(ret));
+                return 1;
+            }
+        }
+
+        if(consumer_running == 1)
+        {   
+            pthread_mutex_lock(&(queue.mutex));
+            consumer_running = 0;
+            pthread_mutex_unlock(&(queue.mutex));
+            ret = pthread_join(tid2,NULL);        
+            if (ret != 0)
+            {
+                fprintf(stderr, "pthread_join: %s\n",strerror(ret));
+                return 1;            
+            }
         }
         ret = pthread_create(&tid2,NULL,consumer,&queue);
         if(ret != 0)
@@ -234,24 +317,21 @@ int main(int argc,char *argv[])
             fprintf(stderr,"pthread creat:%s",strerror(ret));
             return 1;
         }
-        ret = pthread_join(tid1,NULL);        
-        if (ret != 0)
-        {
-            fprintf(stderr, "pthread_join: %s\n",strerror(ret));
-            return 1;
-        }
-        ret = pthread_join(tid2,NULL);        
-        if (ret != 0)
-        {
-            fprintf(stderr, "pthread_join: %s\n",strerror(ret));
-            return 1;
-    
-        }
-        frame_queue_deinit(&queue);    
-        video_deinit(&dev);
-        usleep(3000000);
+        
+        
+   
     }
-    
+
+    ret = pthread_join(tid1,NULL);        
+    if(ret != 0)
+    {
+        fprintf(stderr, "pthread_join: %s\n",strerror(ret));
+        return 1;
+    }
+
+     
+    frame_queue_deinit(&queue);    
+    video_deinit(&dev);    
     
     return 0;
 

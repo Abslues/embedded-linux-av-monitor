@@ -190,6 +190,15 @@ stream_fail:
     return EXIT_FAILURE;
 }
 
+/**
+ * @brief 用poll等待从dev的fd成员对应的设备的驱动缓冲区取出一帧，取出的缓冲区的信息放在dqbuf中  
+ * @param  dev 记录摄像头设备信息的结构体       
+ * @param  dqbuf  指向用于记录取出的缓冲区信息的结构体的指针
+ * @param  timeout_ms 期望的poll等待的时间    
+ * @return 若成功取出缓冲区，返回EXIT_SUCCESS 
+ * 		   若中途失败，返回EXIT_FAILURE       
+ *		   调用者应该检查dqbuf中的flags标志位		         			               
+ */
 int video_get_frame(struct video_device *dev, struct v4l2_buffer *dqbuf,int timeout_ms)
 {
     struct pollfd pfd = {0};
@@ -226,11 +235,13 @@ int video_get_frame(struct video_device *dev, struct v4l2_buffer *dqbuf,int time
         perror("dqbuf");
         goto get_frame_fail;
     }
+    /*标志位的检查应由调用者进行
     if(dqbuf->flags & V4L2_BUF_FLAG_ERROR)
     {
         fprintf(stderr,"dequeue buffer was wrong\n");
         goto get_frame_fail; 
     }
+    */
 get_frame_success:
     return EXIT_SUCCESS;
 get_frame_fail:

@@ -14,30 +14,29 @@ int frame_queue_init(struct frame_queue *queue,unsigned int capacity,size_t fram
     queue->capacity = capacity;
 
     queue->buffer_manager = calloc(capacity,sizeof(buffer_manager));
-    for(int i = 0;i < capacity;i++)
-    {
-        queue->buffer_manager[i].buffer = calloc(1,frame_length);
-        queue->buffer_manager[i].length = frame_length;
-    }
     if(queue->buffer_manager == NULL)
     {
         perror("calloc");
         return -1;
     }
+    for(uint32_t i = 0;i < capacity;i++)
+    {
+        queue->buffer_manager[i].buffer = calloc(1,frame_length);
+        queue->buffer_manager[i].length = frame_length;
+    }
+    
     ret = pthread_mutex_init(&(queue->mutex),NULL);
     if(ret != 0)
     {
         fprintf(stderr,"mutex init:%s\n",strerror(ret));
-        
-        
+               
     }
 
     ret = pthread_cond_init(&(queue->not_empty),NULL);
     if(ret != 0)
     {
         fprintf(stderr,"cond init:%s\n",strerror(ret));
-        
-        
+           
     }
     return 0;  
 }
@@ -51,14 +50,17 @@ int frame_queue_push(struct frame_queue *queue,const void *data,struct v4l2_buff
         fprintf(stderr, "queue has been closed\n");
         return -1;    
     }
+    if(dqbuf->bytesused > queue->buffer_manager[queue->tail].length)
+    {
+        fprintf(stderr,"the userspace's buffer too small\n");
+        return -1;
+    }
    
-
     memcpy(queue->buffer_manager[queue->tail].buffer,data,dqbuf->bytesused);
         
     queue->buffer_manager[queue->tail].bytesused = dqbuf->bytesused;
     
     queue->buffer_manager[queue->tail].sequence = dqbuf->sequence;
-
 
     queue->tail = (queue->tail+1)%queue->capacity;
     if(queue->count == queue->capacity)
@@ -75,13 +77,18 @@ int frame_queue_push(struct frame_queue *queue,const void *data,struct v4l2_buff
     return 0;
 }
 
-int frame_queue_pop(struct frame_queue *queue,buffer_manager *work_frame_manager)
+int frame_queue_pop(struct frame_queue *queue,buffer_manager *work_frame_manager,int extra_condition)
 {   
     void* temp;
     pthread_mutex_lock(&(queue->mutex));
-    while((queue->count == 0) && (queue->closed == 0))
+    while((queue->count == 0) && (queue->closed == 0) && (extra_condition == 0))
     {
         pthread_cond_wait(&(queue->not_empty),&(queue->mutex));
+    }
+    if(extra_condition == 1)
+    {
+        pthread_mutex_unlock(&(queue->mutex));
+        return -1; 
     }
     if(queue->closed == 1 && queue->count == 0)
     {   
@@ -117,7 +124,7 @@ int frame_queue_deinit(struct frame_queue *queue)
         fprintf(stderr, "queue has not been closed\n");
         return -1;    
     }
-    for(int i = 0;i < queue->capacity;i++)
+    for(uint32_t i = 0;i < queue->capacity;i++)
     {
         free(queue->buffer_manager[i].buffer);
     }

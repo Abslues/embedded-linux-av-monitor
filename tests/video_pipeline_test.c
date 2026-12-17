@@ -19,12 +19,10 @@
 int listen_fd;
 int client_fd;
 int server_running = 1;
-int consumer_running = 0;
 
 struct video_device dev = {
     .fd = -1,
 };
-
 
 struct v4l2_buffer dqbuf = {
     .type = V4L2_BUF_TYPE_VIDEO_CAPTURE,
@@ -36,7 +34,10 @@ struct timespec pend;
 struct timespec cstart;
 struct timespec cend;
 
-
+/*
+    生产者线程：负责开启stream，关闭stream。
+		      从驱动缓冲区队列中取出缓冲区，并把缓冲区复制到应用程序的缓冲区中，然后把缓冲区归还给驱动
+*/
 void *producer(void *arg)
 {      
     int last_sequence = -1;
@@ -60,14 +61,15 @@ void *producer(void *arg)
         }
         if(dqbuf.flags & V4L2_BUF_FLAG_ERROR)
         {   
-            broken_freame++;
-            continue;
+            broken_freame++;            
         }
-        
-        lost_total_sequence += dqbuf.sequence-last_sequence-1;
-        last_sequence = dqbuf.sequence;
-        frame_queue_push(queue,dev.buffers[dqbuf.index].start,&dqbuf);
-        
+        else
+        {
+            frame_queue_push(queue,dev.buffers[dqbuf.index].start,&dqbuf);
+            lost_total_sequence += dqbuf.sequence-last_sequence-1;
+            last_sequence = dqbuf.sequence;    
+        }
+                                
         if(video_put_frame(&dev,&dqbuf) != EXIT_SUCCESS)
         {
             break;
@@ -92,23 +94,22 @@ void *consumer(void *arg)
 {           
     int ret = 0;
     int consume_frame = 0;
-    int transfer_fd = client_fd;
     buffer_manager work_frame_manager = {0};
     work_frame_manager.length = dev.buffer_longest_length;
     //ssize_t net_bytesused;
     const char end[] = "--frame--\r\n";
+    struct session* session = arg;
     
     work_frame_manager.buffer = calloc(1,work_frame_manager.length);
-
-    struct frame_queue* queue = arg;
-
-    pthread_mutex_lock(&(queue->mutex));
-    consumer_running = 1;
-    pthread_mutex_unlock(&(queue->mutex));
+    if(work_frame_manager.buffer == NULL)
+    {   
+        send_all(session->fd, end, sizeof(end) - 1, 0);
+        return (void *)-1;
+    }
     
-    while(ret >= 0 || consumer_running == 1)
+    while(ret >= 0 && session->session_close_request == 0)
     {
-        ret = frame_queue_pop(queue,&work_frame_manager);
+        ret = frame_queue_pop(session->queue,&work_frame_manager,session->session_close_request);
         if(ret < 0)
         {
             break;
@@ -127,7 +128,7 @@ void *consumer(void *arg)
             return (void*)-1;
         }
         */
-        ret = http_send_frame(transfer_fd, work_frame_manager.buffer, work_frame_manager.bytesused);   
+        ret = http_send_frame(session->fd, work_frame_manager.buffer, work_frame_manager.bytesused);   
     }
 /*    
     FILE* fp;
@@ -156,15 +157,12 @@ void *consumer(void *arg)
 
     fclose(fp);
 */  
-    send_all(transfer_fd, end, sizeof(end) - 1, 0);
+    send_all(session->fd, end, sizeof(end) - 1, 0);
     free(work_frame_manager.buffer);
-    close(transfer_fd);
 
     printf("consumed frame:%d\n",consume_frame);
     return NULL;
 }
-
-
 
 int main(int argc,char *argv[])
 {
@@ -186,16 +184,21 @@ int main(int argc,char *argv[])
         return -1;
     }
 
-    video_init(&dev, argv[1], &config);
-    frame_queue_init(&queue,dev.buffer_count,dev.buffer_longest_length); 
+    if(video_init(&dev, argv[1], &config) != EXIT_SUCCESS)
+    {
+        return -1;
+    }
+    if(frame_queue_init(&queue,dev.buffer_count,dev.buffer_longest_length) != 0) 
+    {
+        video_deinit(&dev);
+        return -1;
+    }
     getfourcc(dev.pixelformat, pixel);
     printf("Pixelformat:%s\nResoulution:%ux%u\nFps:%.2f\nBuffercount:%u\n",pixel,dev.width,dev.height,dev.fps,dev.buffer_count);
 
     pthread_t tid1;
     pthread_t tid2;
     int ret;
-
-    
 
     struct sockaddr_in addr = {0};
 
@@ -242,9 +245,12 @@ int main(int argc,char *argv[])
     "Connection: close\r\n"
     "\r\n";
 */
-    char request[1024];
+    char request[8192];    //为请求头留出足够大的空间，如果小了，比如一开始设置的256，就有可能接收不到完整的请求头
     uint64_t connect_time = 0;
-
+    struct session session={
+        .queue = &queue,
+        .session_close_request = 1, 
+    };
 
 /*
 主线程负责处理网络连接，解析http请求头。如果不是期望的请求，或连接失败或连接关闭，则重试。
@@ -267,8 +273,6 @@ int main(int argc,char *argv[])
 
         if(http_recv_request(client_fd,request,sizeof(request)) != 0)
         {   
-            printf("%s\n",request);   
-            printf("someting error\n");
             close(client_fd);
             continue;
         }
@@ -285,10 +289,9 @@ int main(int argc,char *argv[])
             continue;        
         }
         printf("start streaming\n");
+
+        //connect_time用来统计开始stream传输的次数，只有第一次开始传输时，才开启生产者线程
         connect_time++;
-
-
-
         if(connect_time == 1)
         {
             ret = pthread_create(&tid1,NULL,producer,&queue);
@@ -299,27 +302,31 @@ int main(int argc,char *argv[])
             }
         }
 
-        if(consumer_running == 1)
-        {   
+        if(session.session_close_request == 0)
+        {      
             pthread_mutex_lock(&(queue.mutex));
-            consumer_running = 0;
+            session.session_close_request = 1;   
+            pthread_cond_broadcast(&(queue.not_empty));
             pthread_mutex_unlock(&(queue.mutex));
+            shutdown(session.fd, SHUT_RDWR);
+            //防止消费者阻塞在pop或send
             ret = pthread_join(tid2,NULL);        
             if (ret != 0)
             {
                 fprintf(stderr, "pthread_join: %s\n",strerror(ret));
                 return 1;            
             }
+            close(session.fd);
         }
-        ret = pthread_create(&tid2,NULL,consumer,&queue);
+        session.fd = client_fd;
+        session.session_close_request = 0;
+        ret = pthread_create(&tid2,NULL,consumer,&session);
         if(ret != 0)
         {
             fprintf(stderr,"pthread creat:%s",strerror(ret));
             return 1;
         }
         
-        
-   
     }
 
     ret = pthread_join(tid1,NULL);        
@@ -328,11 +335,9 @@ int main(int argc,char *argv[])
         fprintf(stderr, "pthread_join: %s\n",strerror(ret));
         return 1;
     }
-
      
     frame_queue_deinit(&queue);    
     video_deinit(&dev);    
     
     return 0;
-
 }

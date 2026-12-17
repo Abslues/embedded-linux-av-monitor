@@ -148,8 +148,7 @@ int http_recv_request(int fd,char *buffer,size_t capacity)
  * @return 若成功发送html界面，返回0，这时应再次接收请求头并解析是否请求/stream 
  * 		   若成功开始MJPEG视频流传输，返回1       
  *		   若接收一些内容后断开连接，返回-1并向stderr输出错误原因         
- *		   若请求行格式不对、方法不为GET、请求内容为/favicon.ico，或中间发生错误，则会返回-1      
- *          
+ *		   若请求行格式不对、方法不为GET、请求内容为/favicon.ico，或中间发生错误，则会返回-1                
  */
 
 int http_parse_request(int fd,const char *request)
@@ -267,7 +266,7 @@ int http_parse_request(int fd,const char *request)
         {
             return -1;
         }
-        if(send_all(fd,html,sizeof(html),0) != 0)
+        if(send_all(fd,html,sizeof(html) - 1,0) != 0)
         {
             return -1;
         }

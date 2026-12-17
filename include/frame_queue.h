@@ -31,7 +31,7 @@ int frame_queue_init(struct frame_queue *queue,unsigned int capacity,size_t fram
 
 int frame_queue_push(struct frame_queue *queue,const void *data,struct v4l2_buffer *dqbuf);
 
-int frame_queue_pop(struct frame_queue *queue,buffer_manager *work_frame_manager);
+int frame_queue_pop(struct frame_queue *queue,buffer_manager *work_frame_manager,int extra_condition);
 
 int frame_queue_close(struct frame_queue *queue);
 

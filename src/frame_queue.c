@@ -53,6 +53,7 @@ int frame_queue_push(struct frame_queue *queue,const void *data,struct v4l2_buff
     if(dqbuf->bytesused > queue->buffer_manager[queue->tail].length)
     {
         fprintf(stderr,"the userspace's buffer too small\n");
+        pthread_mutex_unlock(&(queue->mutex));
         return -1;
     }
    
@@ -77,15 +78,15 @@ int frame_queue_push(struct frame_queue *queue,const void *data,struct v4l2_buff
     return 0;
 }
 
-int frame_queue_pop(struct frame_queue *queue,buffer_manager *work_frame_manager,int extra_condition)
+int frame_queue_pop(struct frame_queue *queue,buffer_manager *work_frame_manager,int *extra_condition)
 {   
     void* temp;
     pthread_mutex_lock(&(queue->mutex));
-    while((queue->count == 0) && (queue->closed == 0) && (extra_condition == 0))
+    while((queue->count == 0) && (queue->closed == 0) && (*extra_condition == 0))
     {
         pthread_cond_wait(&(queue->not_empty),&(queue->mutex));
     }
-    if(extra_condition == 1)
+    if(*extra_condition == 1)
     {
         pthread_mutex_unlock(&(queue->mutex));
         return -1; 
